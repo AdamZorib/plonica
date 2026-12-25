@@ -100,11 +100,13 @@ Wiemy o tym dzięki przeprowadzce. W 1885 roku małżeństwo mieszkało już 
 
 ### Ci, którzy wyjechali
 
-Johann Gottlieb Dobberstein z Platendienst skończył seminarium w Malborku. W grudniu 1833 roku ogłoszono, że może zostać nauczycielem. [13](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=13) W samej wsi nie miałby gdzie uczyć. W 1868 roku dzieci chodziły do szkoły w Dębnicy. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/plonica-cmentarz.html)
+Johann Gottlieb Dobberstein z Platendienst skończył seminarium w Malborku. W grudniu 1833 roku ogłoszono, że może zostać nauczycielem. [13](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=13) W samej wsi nie miałby gdzie uczyć. W 1868 roku dzieci chodziły do szkoły w Dębnicy. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/plonica-cmentarz.html) Trzy lata po ogłoszeniu Johann Gottlieb Dobberstein dostał stałą posadę w Pottlitz. Dziś to Potulice koło Złotowa. To najpewniej ten sam człowiek. [71](https://www.digitale-sammlungen.de/de/view/bsb10014909?page=181)
 
 ![Trzeci na liście](assets/seminarzysta-1834.webp)
 
 Johann Gottlieb Dobberstein może zostać nauczycielem. Z wycinka usunięto środek listy. [13](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=13)
+
+Johann Roeding poszedł na wojnę z Francją. W lutym 1871 roku gazeta ze Szczecina wydrukowała go na liście rannych. Odłamek granatu trafił go w głowę. Rana była lekka. [72](https://archive.org/details/jbc.bj.uj.edu.pl.0034_NDIGCZAS042923_103065622/page/n2)
 
 Hermann Steffen urodził się tu 22 grudnia 1859 roku. Wpis o nim trafił do książki o niemieckich osadnikach na Wołyniu, dziś w Ukrainie. Zapisano, że był gospodarzem i stolarzem. [17](https://archive.org/details/wolhynischestage0000kara) Znamy tylko urywek tego zapisu.
 
@@ -122,7 +124,7 @@ Statut związku łąkowego. Pod numerem IV czterej właściciele łąk z Platen
 
 ### Także muzyki
 
-Witte jeździł do wód. W 1878 i 1881 roku był w Bad Kissingen w Bawarii, oba razy w Hôtel Zapf. [22](https://www.digitale-sammlungen.de/de/view/bsb11364101?page=112) [23](https://www.digitale-sammlungen.de/de/view/bsb11474068?page=95)
+Dziedzic Witte był w 1886 i 1892 roku zastępcą naczelnika okręgu. [76](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=462) [77](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=758) Jeździł też do wód. W 1878 i 1881 roku był w Bad Kissingen w Bawarii, oba razy w Hôtel Zapf. [22](https://www.digitale-sammlungen.de/de/view/bsb11364101?page=112) [23](https://www.digitale-sammlungen.de/de/view/bsb11474068?page=95)
 
 W 1892 roku dał ogłoszenie do tygodnika „Daheim”. Szukał od października wychowawczyni z egzaminem, ewangeliczki. Miał dwie córki, dziesięcioletnią i sześcioletnią. Nauczycielka powinna była umieć uczyć „także muzyki”. [27](https://www.digitale-sammlungen.de/de/view/bsb11464038?page=698)
 
@@ -140,13 +142,29 @@ Wydział powiatowy w Chojnicach ogłasza, że gmina Platendienst połączyła s
 
 Co się stało z Gabrielami i Siegiem, nie wiemy. Może Witte wykupił ich ziemię, ale dowodu nie mamy.
 
+### Śmierć dziedzica
+
+Na początku grudnia 1895 roku gazeta z Elbląga podała, że zmarł Julius Witte, dziedzic z Platendienst. [73](https://archive.org/details/dlibra.bibliotekaelblaska.pl.285.13757853/page/n2) Arnold Witte, następny dziedzic, miał wtedy sześć lat. Julius był pewnie jego ojcem. [35](https://archive.org/details/kpbc.umk.pl.644_Danzig_programm_1909_001_227127)
+
+W lutym 1896 roku inspektor z majątku, M. Schnabel, szukał już innej pracy. Najchętniej tam, gdzie jest gorzelnia i tuczy się bydło. [74](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_037_257470/page/n5) Pod koniec roku dworem rządził zarządca Robe. [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_292_257858/page/n3)
+
+### Dziesięć tysięcy marek
+
+W grudniu 1896 roku ktoś szukał przez gazetę Ottona Robego. Był pomocnikiem w handlu i do lutego 1893 roku pracował w Królewcu. Czekał na niego spadek, 10 000 marek. Miał się zgłosić do C. Robego, zarządcy w Platendienst. [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_292_257858/page/n3)
+
+![Spadek czeka](assets/robe-1896.webp)
+
+Ogłoszenie z gazety z Grudziądza. Otto Robe ma się zgłosić po 10 000 marek do zarządcy w Platendienst. Grudzień 1896 roku. [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_292_257858/page/n3)
+
+Nazwisko mieli to samo, więc pewnie byli rodziną. Czy Otto przeczytał ogłoszenie, nie wiemy.
+
 ### Gołębie jaja
 
 W lipcu 1899 roku spadł tu grad wielki jak gołębie jaja. Zniszczył też pola w [Mosinach](https://adamzorib.github.io/mosiny/) i Bukowie. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
 
 ### Ten sam numer
 
-W 1903 roku dwór należał do spadkobierców Wittego. Rządził nim zarządca Robe. W majątku było dwadzieścia koni, 37 krów i 473 owce. [33](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n151/mode/1up)
+W 1903 roku dwór nadal należał do spadkobierców Wittego. Rządził nim wciąż zarządca Robe. W majątku było dwadzieścia koni, 37 krów i 473 owce. [33](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n151/mode/1up)
 
 Arnold Witte urodził się w Platendienst 1 lipca 1889 roku. Jesienią 1908 roku skończył gimnazjum w Gdańsku. Ojciec już nie żył. Jako przyszły zawód Arnold podał rolnictwo. [35](https://archive.org/details/kpbc.umk.pl.644_Danzig_programm_1909_001_227127) W 1912 roku majątek był jego. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/plonica-cmentarz.html)
 
@@ -222,6 +240,8 @@ W lutym 2002 roku 133 osoby podpisały petycję. Chciały świetlicy w dawnej
 
 W grudniu 2003 roku świetlicę przekazano mieszkańcom. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78235) Pół roku później urzędnik z gminy mówił, że dzielnicowy nie ma tam co robić. Wcześniej jeździł do Płonicy niemal codziennie. Teraz wystarczało raz na dwa tygodnie. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78235) Wieś miała też drużynę piłkarską, Płomień Płonica. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74579) W 2002 roku młodzi piłkarze musieli sami zarobić na ubezpieczenie. Zbierali kamienie u gospodarza. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67392)
 
+Na boisku szło im ciężko. W maju 2004 roku Płomień był ostatni w tabeli. Po dwunastu meczach miał zero punktów. Strzelił 10 bramek, a stracił 64. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232)
+
 ## Od 2007 · Własny sołtys
 
 Najpierw Płonica wybrała sołtysa sąsiadom. Zaraz potem dostała własnego.
@@ -252,7 +272,7 @@ W wykazie zabytków gminy Płonica ma dziewiętnaście stanowisk archeologiczny
 
 ### Czego nie wiemy
 
-Nie wiemy, kiedy przyszli tu Wittowie i od kogo kupili dwór. Nie wiemy, gdzie uczył Dobberstein ani co było dalej z Hermannem Steffenem.
+Nie wiemy, kiedy przyszli tu Wittowie i od kogo kupili dwór. Nie wiemy, co było dalej z Hermannem Steffenem.
 
 Nie znamy żadnej relacji z 1945 roku. Nie wiemy, kto pierwszy przyjechał po wojnie, kiedy dokładnie powstał i upadł PGR ani kiedy zbudowano bloki. Nie wiemy też, co zostało z dworu.
 
@@ -301,6 +321,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1892** — Witte szuka wychowawczyni dla dwóch córek. [27](https://www.digitale-sammlungen.de/de/view/bsb11464038?page=698)
 
 **8 IX 1893** — Król rozwiązuje gminę Platendienst. [28](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=543)
+
+**XII 1895** — Umiera dziedzic Julius Witte. [73](https://archive.org/details/dlibra.bibliotekaelblaska.pl.285.13757853/page/n2)
+
+**XII 1896** — Na Ottona Robego czeka 10 000 marek. [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_292_257858/page/n3)
 
 **VII 1899** — Grad wielki jak gołębie jaja. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
 
@@ -372,6 +396,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Johann Gottlieb Dobberstein** — nauczyciel po seminarium w Malborku, 1833 rok
 
+**Johann Roeding** — żołnierz, ranny w głowę, 1871 rok
+
 **Hermann Steffen** — urodzony tu w 1859 roku, gospodarz i stolarz, wpisany do książki o Wołyniu
 
 **Albert Martin Schmidt** — urodzony tu w 1862 roku, nie stawił się do wojska
@@ -383,6 +409,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Julius Witte** — dziedzic, właściciel łąk w 1878 roku
 
 **Albert Gabriel, August Gabriel i August Sieg** — właściciele łąk, 1878 rok
+
+**Otto Robe** — pomocnik w handlu, szukany z powodu spadku w 1896 roku
 
 **Robe i Jaeckel** — zarządcy majątku na początku XX wieku
 
@@ -697,6 +725,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 70. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
    Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
+
+71. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1837](https://www.digitale-sammlungen.de/de/view/bsb10014909?page=181) · DE  
+   S. 71, tabela zatwierdzonych nauczycieli: Johann Gottlieb Dobberstein, Pottlitz, Kreis Flatow, 3 grudnia, „definitiv”, wyznanie ewangelickie. — Odczyt ze skanu · XII 2026
+
+72. [Stettiner Zeitung, nr 37, 12 II 1871](https://archive.org/details/jbc.bj.uj.edu.pl.0034_NDIGCZAS042923_103065622/page/n2) · DE  
+   Lista strat nr 167–171, 1. połączony pomorski pułk Landwehry, batalion Konitz: Joh. Roeding z Platendienst, Kreis Konitz, lekko ranny odłamkiem granatu w głowę. — Odczyt ze skanu · XII 2026
+
+73. [Altpreußische Zeitung (Elbląg), nr 285, 5 XII 1895](https://archive.org/details/dlibra.bibliotekaelblaska.pl.285.13757853/page/n2) · DE  
+   Wiadomości rodzinne z innych stron, zmarli: „Herr Rittergutsbesitzer Julius Witte-Platendienst”. — Odczyt ze skanu · XII 2026
+
+74. [Der Gesellige (Grudziądz), nr 37, 13 II 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_037_257470/page/n5) · DE  
+   Ogłoszenie: M. Schnabel, inspektor w majątku Platendienst, szuka posady „als zweiter Beamter” od 15 lutego albo później. — Odczyt ze skanu · XII 2026
+
+75. [Der Gesellige (Grudziądz), nr 292, 12 XII 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_292_257858/page/n3) · DE  
+   Ogłoszenie nr 3117: Otto Robe, dawny pomocnik handlowy, do lutego 1893 w Królewcu, ma się zgłosić po spadek 10 000 marek do C. Robego, zarządcy w Platendienst. — Odczyt ze skanu · XII 2026
+
+76. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1886](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=462) · DE  
+   Mianowania w powiecie Konitz: 21 VIII 1886 Witte z Platendienst zastępcą naczelnika okręgu Jacobsdorf (Amtsvorsteher-Stellvertreter). — Odczyt ze skanu · XII 2026
+
+77. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1892](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=758) · DE  
+   Mianowania z 10 września 1892: Gutsbesitzer Witte w Platendienst znów zastępcą naczelnika okręgu Jakobsdorf. — Odczyt ze skanu · XII 2026
+
+78. [Dziennik Człuchowski, 21 V 2004](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232) · PL  
+   Tabela powiatowej klasy „B”, grupa II: LZS Płomień Płonica, 12 meczów, 0 punktów, bramki 10:64; ostatni mecz oddany walkowerem. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
