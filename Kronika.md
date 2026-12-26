@@ -292,6 +292,14 @@ W grudniu 2003 roku świetlicę przekazano mieszkańcom. [57](https://bibliote
 
 Na boisku szło im ciężko. W maju 2004 roku Płomień był ostatni w tabeli. Po dwunastu meczach miał zero punktów. Strzelił 10 bramek, a stracił 64. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232)
 
+### Spór o biurowiec
+
+Po PGR w Płonicy zostały między innymi trzy obory, betonowa stodoła i biurowiec. Sprzedawała je Agencja Nieruchomości Rolnych. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81949) Przetarg na biurowiec wyznaczono na 22 lipca 2005 roku. Jedna z mieszkanek też chciała wystartować. Skarżyła się, że datę poznała dopiero od dziennikarzy, a w agencji mówiono jej, że musi kupić całe gospodarstwo. Dozorca terenu już w biurowcu mieszkał i go remontował. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81944)
+
+Urzędnik z agencji odpowiedział, że termin można było poznać w gminie, u sołtysa i w oddziale agencji. Remont był bez zgody, na własne ryzyko dozorcy. W przetargu mógł wystartować każdy, a budynek miał dostać ten, kto da więcej. Gmina Człuchów chciała tam wcześniej urządzić mieszkania socjalne, ale agencja się nie zgodziła. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81944)
+
+Miesiąc później gazeta wysłuchała dozorcy. Był rolnikiem. Przyjechał z rodziną i pół roku mieszkał w przyczepie kempingowej. Biurowiec, jak mówił, stał pusty siedem lat i dopiero oni wstawili okna. Teraz go kupili i czekali na przetarg na obory. Planował chlewnię i pracę dla dwóch osób. O przetargu, przekonywał, można było przeczytać na tablicy ogłoszeń. „Gdybyśmy tu nie zamieszkali, nie byłoby już nic”, mówił. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81949) Co było dalej, nie wiemy.
+
 ### Niebezpieczny zabytek
 
 Jesienią 2005 roku kończyła się budowa kanalizacji dla [Dębnicy](https://adamzorib.github.io/debnica/) i Płonicy. Stara oczyszczalnia ścieków w Płonicy miała zniknąć. Od dawna źle działała i była niebezpieczna. Należała do Agencji Nieruchomości Rolnych. Wójt mówił, że na razie teren zabezpieczono taśmą ostrzegawczą. Podobnie było w Jęcznikach Małych. Gazeta dała tytuł „Niebezpieczne zabytki”. [83](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81962)
@@ -312,7 +320,7 @@ W 2002 roku mieszkaniec Płonicy mówił, że najważniejsza jest droga do Dę
 
 Sekretarz gminy tłumaczył, że kilometr asfaltu kosztuje ponad milion złotych. „Autostrady tu na pewno nie będzie”. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82272)
 
-Na jesieni 2009 roku gmina poprosiła o pieniądze z państwowego programu. Była siedemnasta na liście, tuż pod kreską. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82463) Pomogły oszczędności innych gmin i powiatów. Ich przetargi wyszły taniej i pieniędzy starczyło także na tę drogę. Dwa kilometry miały kosztować 1,7 miliona złotych, prawie dwa razy mniej, niż zakładano. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82628) Zamiast asfaltu zaplanowano polbruk. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629) Relacji z otwarcia drogi nie znaleźliśmy.
+Na jesieni 2009 roku gmina poprosiła o pieniądze z państwowego programu. Była siedemnasta na liście, tuż pod kreską. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82463) Pomogły oszczędności innych gmin i powiatów. Ich przetargi wyszły taniej i pieniędzy starczyło także na tę drogę. Dwa kilometry miały kosztować 1,7 miliona złotych, prawie dwa razy mniej, niż zakładano. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82628) Zamiast asfaltu zaplanowano polbruk. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629) Relacji z otwarcia drogi nie znaleźliśmy. W 2010 roku gmina zapowiadała też remont 650 metrów drogi w samej Płonicy, w stronę Bukowa. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82627)
 
 Wcześniej doprowadzono do obu wsi kanalizację, siedem i pół kilometra rur. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82630)
 
@@ -427,6 +435,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **II 2002** — 133 podpisy w sprawie świetlicy. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391)
 
 **XII 2003** — Świetlica w dawnej kotłowni. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78235)
+
+**VII 2005** — Spór przed przetargiem na dawny biurowiec PGR. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81944)
 
 **X 2005** — Stara oczyszczalnia ma zniknąć. [83](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81962)
 
@@ -880,6 +890,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 97. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 6 VIII 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JGTTFMBESKWBAM35I45AOXNSM7GR6Y7Z?issuepage=11) · DE  
    S. 11, rejestr spółdzielni sądu w Złotowie: Arnold Witte z Płonicy w zarządzie kasy Raiffeisena. — Odczyt ze skanu · XII 2026
+
+98. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 15 VII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81944) · PL  
+   S. 1 i 3: skarga mieszkanki przed przetargiem na biurowiec po PGR, odpowiedzi Agencji Nieruchomości Rolnych i gminy Człuchów. — Tekst rozpoznany maszynowo · XII 2026
+
+99. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 19 VIII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81949) · PL  
+   S. 2: rozmowa z dozorcą i jego żoną, którzy kupili biurowiec. — Tekst rozpoznany maszynowo · XII 2026
+
+100. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 21 V 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82627) · PL  
+   S. 4: oferty na przebudowę drogi z Dębnicy do Płonicy i plan remontu drogi wewnętrznej w Płonicy. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
