@@ -116,7 +116,7 @@ Johann Gottlieb Dobberstein z Platendienst skończył seminarium w Malborku. W
 
 Johann Gottlieb Dobberstein może zostać nauczycielem. Z wycinka usunięto środek listy. [13](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=13)
 
-Johann Roeding poszedł na wojnę z Francją. W lutym 1871 roku gazeta ze Szczecina wydrukowała go na liście rannych. Odłamek granatu trafił go w głowę. Rana była lekka. [73](https://archive.org/details/jbc.bj.uj.edu.pl.0034_NDIGCZAS042923_103065622/page/n2)
+Johann Roeding poszedł na wojnę z Francją. W lutym 1871 roku gazeta ze Szczecina wydrukowała go na liście rannych. Odłamek granatu trafił go w głowę. Rana była lekka. [73](https://archive.org/details/jbc.bj.uj.edu.pl.0034_NDIGCZAS042923_103065622/page/n2) Gazeta z Kolonii podała też miejsce i dzień: na wysuniętych posterunkach pod Belfortem, 4 stycznia. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q4P4TFPDNFHDTUIURF2QUMD3WRIIRCEF?issuepage=4)
 
 Hermann Steffen urodził się tu 22 grudnia 1859 roku. Wpis o nim trafił do książki o niemieckich osadnikach na Wołyniu, dziś w Ukrainie. Zapisano, że był gospodarzem i stolarzem. [17](https://archive.org/details/wolhynischestage0000kara) Znamy tylko urywek tego zapisu.
 
@@ -292,6 +292,8 @@ Na początku 2002 roku śnieg odciął od świata większość miejscowości po
 
 Płonica i Dębnica miały jednego sołtysa. „Jesteśmy jak piąte koło u wozu”, mówił w 2002 roku mieszkaniec Płonicy. „Zawsze byliśmy przyszywani raz tu, raz tam”. Kiedyś wieś należała do sołectwa Bukowo. Dzieci z obu wsi chodziły do różnych szkół, a dorośli do różnych parafii. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67392)
 
+W lutym 2002 roku gazeta napisała, że po dzieci z Płonicy przyjeżdża już szkolny autobus. Za darmo woził je do szkół w Bukowie i Wierzchowie. Wcześniej jeździły zwykłym autobusem i trzeba było kupować bilety miesięczne. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67389)
+
 ### Kotłownia
 
 W lutym 2002 roku 133 osoby podpisały petycję. Chciały świetlicy w dawnej kotłowni. Obiecały, że same ją wyremontują. Prosiły tylko o materiały. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391)
@@ -443,6 +445,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IX 2001** — Zeszyt z długami znów pełny. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67609)
 
 **I 2002** — Dwumetrowe zaspy na drodze z Bukowa. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67387)
+
+**II 2002** — Gazeta: dzieci jeżdżą do szkół darmowym szkolnym autobusem. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67389)
 
 **II 2002** — 133 podpisy w sprawie świetlicy. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391)
 
@@ -920,6 +924,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 103. [Dziennik Człuchowski, 25 I 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67387) · PL  
    „Najgorsze trzy tygodnie”: zasypane drogi w powiecie, między innymi Bukowo–Płonica. — Tekst rozpoznany maszynowo · XII 2026
+
+104. [Kölnische Zeitung, 5 II 1871](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q4P4TFPDNFHDTUIURF2QUMD3WRIIRCEF?issuepage=4) · DE  
+   S. 4, lista rannych, batalion landwery z Chojnic: „J. Roeding, Platendienst”, lekko ranny przed Belfortem 4 stycznia. — Odczyt ze skanu · XII 2026
+
+105. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 8 II 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67389) · PL  
+   Reportaż z Płonicy, między innymi o dowożeniu dzieci do szkół. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
