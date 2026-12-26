@@ -134,7 +134,7 @@ Witte szuka wychowawczyni, która umie też uczyć muzyki. [27](https://www.digi
 
 ### Król rozwiązuje gminę
 
-Obok dworu była osobna gmina wiejska. Bardzo mała. W 1871 roku miała 20 mieszkańców, [19](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=216) a w 1885 roku 26. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/plonica-cmentarz.html) Razem z dworem w 1868 roku stało tu siedem domów i mieszkało 65 osób. [5](https://polona.pl/preview/7bac628c-0401-40af-90c1-1f33853574fa) 8 września 1893 roku król Wilhelm II kazał małą gminę rozwiązać. Od 1 listopada jej grunty należały do obszaru dworu. [28](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=543) [29](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=587)
+Obok dworu była osobna gmina wiejska. Bardzo mała. W 1871 roku miała 20 mieszkańców, [19](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=216) w 1885 roku 26, [6](https://poewangelicku.pl/przewodnik/dziedzictwo/plonica-cmentarz.html) a w 1892 roku 24. [31](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) Razem z dworem w 1868 roku stało tu siedem domów i mieszkało 65 osób. [5](https://polona.pl/preview/7bac628c-0401-40af-90c1-1f33853574fa) 8 września 1893 roku król Wilhelm II kazał małą gminę rozwiązać. Od 1 listopada jej grunty należały do obszaru dworu. [28](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=543) [29](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=587)
 
 ![Koniec gminy](assets/koniec-gminy-1893.webp)
 
