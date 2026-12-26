@@ -186,6 +186,10 @@ Pytanie zarządcy Robego do innych rolników, marzec 1898 roku. Drillmaschine t
 
 W lipcu 1899 roku spadł tu grad wielki jak gołębie jaja. Zniszczył też pola w [Mosinach](https://adamzorib.github.io/mosiny/) i Bukowie. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
 
+### Prezes z Platendienst
+
+W lipcu 1906 roku rolnicy z [Mosin](https://adamzorib.github.io/mosiny/) i okolicy założyli spółdzielnię mleczarską. Chcieli razem przerabiać i sprzedawać mleko. Na jej czele stanął Franz Purwien, zarządca z Platendienst. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MDISNVJCFT3VV33LU6M4JDYLOTWZM2BB?issuepage=15) Trzy lata wcześniej majątkiem rządził jeszcze Robe. [33](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n151/mode/1up)
+
 ### Ten sam numer
 
 W 1903 roku dwór nadal należał do spadkobierców Wittego. Rządził nim wciąż zarządca Robe. W majątku było dwadzieścia koni, 37 krów i 473 owce. [33](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n151/mode/1up)
@@ -220,7 +224,7 @@ To plan trasy, a nie relacja. Późniejsza gazeta wymienia [Wierzchowo](https:/
 
 ### Witte w zarządach
 
-Arnold Witte zajmował się też pieniędzmi sąsiadów. W 1921 roku dziedzic A. Witte, najpewniej on, wszedł do zarządu kasy [w Mosinach](https://adamzorib.github.io/mosiny/#kasa1921). [93](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X2VXSVAPWN6JU5PWDFQOP6G3ZPZJ3LRB?issuepage=28) 6 lipca 1929 roku sąd zapisał, że Arnold Witte wszedł do zarządu kasy rolniczej w Złotowie. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JGTTFMBESKWBAM35I45AOXNSM7GR6Y7Z?issuepage=11) Co się tu działo w 1945 roku i co się stało z Arnoldem, nie wiemy.
+Arnold Witte zajmował się też pieniędzmi sąsiadów. W 1921 roku dziedzic A. Witte, najpewniej on, wszedł do zarządu kasy [w Mosinach](https://adamzorib.github.io/mosiny/#kasa1921). [93](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X2VXSVAPWN6JU5PWDFQOP6G3ZPZJ3LRB?issuepage=28) 6 lipca 1929 roku sąd zapisał, że Arnold Witte wszedł do zarządu kasy rolniczej w Złotowie. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JGTTFMBESKWBAM35I45AOXNSM7GR6Y7Z?issuepage=11) Co się tu działo w 1945 roku i co się stało z Arnoldem, nie wiemy. Sąsiednie wsie, [Bukowo](https://adamzorib.github.io/bukowo/), [Dębnicę](https://adamzorib.github.io/debnica/) i Mosiny, zajęła 24 lutego 1945 roku radziecka 19. Armia. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 ## 1945–1990 · Do szkoły dyliżansem
 
@@ -279,6 +283,10 @@ Gmina też miała dla niego prezent. Podarowała mu kosiarkę, „żeby mógł w
 ### Zeszyt
 
 Minął rok. Gazeta przypomniała, że jeden z kandydatów „wyczyścił zeszyt” i zapłacił wszystkie długi. Nazwiska nie podała. We wrześniu 2001 roku zeszyt znów był pełny. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67609)
+
+### Trzy tygodnie zimy
+
+Na początku 2002 roku śnieg odciął od świata większość miejscowości powiatu. Droga z Bukowa do Płonicy była jedną z najbardziej zasypanych. Zaspy sięgały dwóch metrów. Jeden z ciągników z pługiem pracował na drogach powiatu 31 godzin bez przerwy. Zmieniali się tylko kierowcy. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67387)
 
 ### Piąte koło
 
@@ -400,6 +408,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 1899** — Grad wielki jak gołębie jaja. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
 
+**21 VII 1906** — Zarządca Purwien na czele spółdzielni mleczarskiej w Mosinach. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MDISNVJCFT3VV33LU6M4JDYLOTWZM2BB?issuepage=15)
+
 **1914** — Witte ma telefon numer 22. [39](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up)
 
 **VI 1917** — Witte szuka dojarza do czterdziestu krów. [92](https://www.deutsche-digitale-bibliothek.de/newspaper/item/73MZN4I44FS2R4733ZSPJ54DSP42PENT?issuepage=7)
@@ -431,6 +441,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IX 2000** — Kandydat na prezydenta spłaca długi w sklepach. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59931)
 
 **IX 2001** — Zeszyt z długami znów pełny. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67609)
+
+**I 2002** — Dwumetrowe zaspy na drodze z Bukowa. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67387)
 
 **II 2002** — 133 podpisy w sprawie świetlicy. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391)
 
@@ -899,6 +911,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 100. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 21 V 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82627) · PL  
    S. 4: oferty na przebudowę drogi z Dębnicy do Płonicy i plan remontu drogi wewnętrznej w Płonicy. — Tekst rozpoznany maszynowo · XII 2026
+
+101. [Głos Słupski, nr 55, 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+   Kalendarz walk z 1945 roku: miejscowości i dni ich zajęcia. — Tekst rozpoznany maszynowo · XII 2026
+
+102. [Deutscher Reichsanzeiger, 15 VIII 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MDISNVJCFT3VV33LU6M4JDYLOTWZM2BB?issuepage=15) · DE  
+   S. 15: wpis spółdzielni mleczarskiej w Mosinach, statut z 21 lipca i zarząd. — Odczyt ze skanu · XII 2026
+
+103. [Dziennik Człuchowski, 25 I 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67387) · PL  
+   „Najgorsze trzy tygodnie”: zasypane drogi w powiecie, między innymi Bukowo–Płonica. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
