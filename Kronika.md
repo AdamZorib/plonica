@@ -859,7 +859,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 2: początek procesu w Chojnicach i lista przysięgłych, wśród nich Julius Witte z Płonicy. — Odczyt ze skanu · XII 2026
 
 87. [Staatsbürger-Zeitung, 2 III 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KTQNCYBBEOZR5VGZJAHWIXVFH2CSJEIE?issuepage=5) · DE  
-   S. 5: oskarżeni, pożar z 1881 roku, wyrok z Koszalina i początek procesu w Chojnicach 29 II. Gazeta antysemicka, niechętna oskarżonym. — Tekst rozpoznany maszynowo · XII 2026
+   S. 5: oskarżeni, pożar z 1881 roku, wyrok z Koszalina i początek procesu w Chojnicach 29 II. Gazeta antysemicka, niechętna oskarżonym. — Odczyt ze skanu · XII 2026
 
 88. [Ruhrorter Zeitung, 8 III 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4CKV3ZTXETGSNBSUIG3U2I6OHVHZWZXA?issuepage=2) · DE  
    S. 2, dział „Vermischtes”: prokurator żądał winy wszystkich, wszyscy są uniewinnieni. — Odczyt ze skanu · XII 2026
@@ -871,7 +871,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 9, dział listów: zarządca C. Robe pyta o najlepszy siewnik. — Odczyt ze skanu · XII 2026
 
 91. [Deutsche Tageszeitung, 20 IX 1915](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MYVF4BYBHBTUT7MOIQ4GLHSPIUJ66JV5?issuepage=8) · DE  
-   S. 8, ogłoszenie: majątek Płonica szuka zarządcy do tysiąca mórg. — Tekst rozpoznany maszynowo · XII 2026
+   S. 8, ogłoszenie: majątek Płonica szuka zarządcy do tysiąca mórg. — Odczyt ze skanu · XII 2026
 
 92. [Deutsche Tageszeitung, 19 VI 1917](https://www.deutsche-digitale-bibliothek.de/newspaper/item/73MZN4I44FS2R4733ZSPJ54DSP42PENT?issuepage=7) · DE  
    S. 7, ogłoszenie Wittego: potrzebny dojarz „najlepiej z własnymi ludźmi”. — Odczyt ze skanu · XII 2026
