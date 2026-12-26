@@ -62,7 +62,7 @@ Platendienst na skraju doliny. Na wschód jezioro. Zaczyna się przed Mąkowem i
 
 ### Pod młotek
 
-W sierpniu 1830 roku berlińska gazeta zapowiedziała licytację. Sąd w Kwidzynie wystawiał Jakobsdorf ze wszystkimi folwarkami. Jednym z nich był Platendienst. Całość oszacowano na 58 318 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). Termin wyznaczono na 17 listopada. [12](https://www.digitale-sammlungen.de/de/view/bsb10486434?page=955) Kto kupił i czy w ogóle ktoś kupił, nie wiemy.
+W sierpniu 1830 roku berlińska gazeta zapowiedziała licytację. Sąd w Kwidzynie wystawiał Jakobsdorf ze wszystkimi folwarkami. Jednym z nich był Platendienst. Całość oszacowano na 58 318 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). Termin wyznaczono na 17 listopada. [12](https://www.digitale-sammlungen.de/de/view/bsb10486434?page=955) Kto kupił i czy w ogóle ktoś kupił, nie wiemy.
 
 ![58 318 talarów](assets/licytacja-1830.webp)
 
@@ -150,11 +150,11 @@ W lutym 1896 roku inspektor z majątku, M. Schnabel, szukał już innej pracy
 
 ### Dziesięć tysięcy marek
 
-W grudniu 1896 roku ktoś szukał przez gazetę Ottona Robego. Był pomocnikiem w handlu i do lutego 1893 roku pracował w Królewcu. Czekał na niego spadek, 10 000 marek. Miał się zgłosić do C. Robego, zarządcy w Platendienst. [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_292_257858/page/n3)
+W grudniu 1896 roku ktoś szukał przez gazetę Ottona Robego. Był pomocnikiem w handlu i do lutego 1893 roku pracował w Królewcu. Czekał na niego spadek, 10 000 marek. Miał się zgłosić do C. Robego, zarządcy w Platendienst. [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_292_257858/page/n3)
 
 ![Spadek czeka](assets/robe-1896.webp)
 
-Ogłoszenie z gazety z Grudziądza. Otto Robe ma się zgłosić po 10 000 marek do zarządcy w Platendienst. Grudzień 1896 roku. [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_292_257858/page/n3)
+Ogłoszenie z gazety z Grudziądza. Otto Robe ma się zgłosić po 10 000 marek do zarządcy w Platendienst. Grudzień 1896 roku. [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_292_257858/page/n3)
 
 Nazwisko mieli to samo, więc pewnie byli rodziną. Czy Otto przeczytał ogłoszenie, nie wiemy.
 
@@ -324,7 +324,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XII 1895** — Umiera dziedzic Julius Witte. [73](https://archive.org/details/dlibra.bibliotekaelblaska.pl.285.13757853/page/n2)
 
-**XII 1896** — Na Ottona Robego czeka 10 000 marek. [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_292_257858/page/n3)
+**XII 1896** — Na Ottona Robego czeka 10 000 marek. [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_292_257858/page/n3)
 
 **VII 1899** — Grad wielki jak gołębie jaja. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
 
@@ -550,7 +550,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Nr 1711: Platendienst, dobra szlacheckie, 6 dymów, 32 mieszkańców. — Tekst rozpoznany maszynowo · XII 2026
 
 12. [Allgemeine Preußische Staats-Zeitung, Allgemeiner Anzeiger, 17 VIII 1830](https://www.digitale-sammlungen.de/de/view/bsb10486434?page=955) · DE  
-   Licytacje sądowe (Subhastationen): Jakobsdorff z folwarkami Platendienst, Neuhoff, Jenznick, Mankau, Blumfelde i młynem Neumühle; 58 318 talarów, termin 17 XI 1830 w Kwidzynie. — Odczyt ze skanu · XII 2026
+   Licytacje sądowe (Subhastationen): Jakobsdorff z folwarkami Platendienst, Neuhoff, Jenznick, Mankau, Blumfelde i młynem Neumühle; 58 318 talarów, termin 17 XI 1830 w Kwidzynie. — Odczyt ze skanu · XII 2026
 
 13. [Amtsblatt der Regierung zu Marienwerder (Kwidzyn), 1834](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=13) · DE  
    Królewiec, 13 XII 1833: absolwenci seminarium nauczycielskiego w Malborku. Nr 3: „Johann Gottlieb Dobberstein, evangelisch aus Platendienst bei Konitz”. — Odczyt ze skanu · XII 2026
@@ -706,7 +706,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    „Schetynówki spod kreski”: dzięki oszczędnościom na innych przetargach pieniędzy starczyło na drogę Dębnica–Płonica, 2 km za 1,7 mln zł. — Tekst rozpoznany maszynowo · XII 2026
 
 64. [Dziennik Bałtycki, dodatek Dziennik Człuchowski, 4 VI 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629) · PL  
-   Przetarg na drogę Dębnica–Płonica: 14 V 2010 otwarto siedem ofert, najtańsza 1 720 318,31 zł. Szczegóły drogi w numerze 82627 (21 V 2010). — Tekst rozpoznany maszynowo · XII 2026
+   Przetarg na drogę Dębnica–Płonica: 14 V 2010 otwarto siedem ofert, najtańsza 1 720 318,31 zł. Szczegóły drogi w numerze 82627 (21 V 2010). — Tekst rozpoznany maszynowo · XII 2026
 
 65. [Dziennik Bałtycki, dodatek Dziennik Człuchowski, 11 VI 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82630) · PL  
    Kanalizacja Dębnica–Płonica, 7,5 km. — Tekst rozpoznany maszynowo · XII 2026
@@ -739,7 +739,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Ogłoszenie: M. Schnabel, inspektor w majątku Platendienst, szuka posady „als zweiter Beamter” od 15 lutego albo później. — Odczyt ze skanu · XII 2026
 
 75. [Der Gesellige (Grudziądz), nr 292, 12 XII 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_292_257858/page/n3) · DE  
-   Ogłoszenie nr 3117: Otto Robe, dawny pomocnik handlowy, do lutego 1893 w Królewcu, ma się zgłosić po spadek 10 000 marek do C. Robego, zarządcy w Platendienst. — Odczyt ze skanu · XII 2026
+   Ogłoszenie nr 3117: Otto Robe, dawny pomocnik handlowy, do lutego 1893 w Królewcu, ma się zgłosić po spadek 10 000 marek do C. Robego, zarządcy w Platendienst. — Odczyt ze skanu · XII 2026
 
 76. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1886](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=462) · DE  
    Mianowania w powiecie Konitz: 21 VIII 1886 Witte z Platendienst zastępcą naczelnika okręgu Jacobsdorf (Amtsvorsteher-Stellvertreter). — Odczyt ze skanu · XII 2026
