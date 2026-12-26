@@ -8,7 +8,7 @@ Między Dębnicą, Bukowem i Mosinami leżało pole. Wsie wokół miały nazwy.
 
 ### Świeży kopiec
 
-Ludzie bywali tu dużo wcześniej. W 1970 roku na żwirowym pagórku koło Płonicy odkryto stary cmentarz. Prochy zmarłych chowano w glinianych naczyniach. [68](http://web.archive.org/web/20200218163541/http://ugczluchow.pl:80/rys-historyczny-debnica.html)
+Ludzie bywali tu na długo przed pierwszym zapisem nazwy. W 1970 roku na żwirowym pagórku koło Płonicy odkryto stary cmentarz. Prochy zmarłych chowano w glinianych naczyniach. [67](http://web.archive.org/web/20200218163541/http://ugczluchow.pl:80/rys-historyczny-debnica.html)
 
 Nazwę Platendienst pierwszy raz zapisano 21 kwietnia 1352 roku. Sołtys [Bukowa](https://adamzorib.github.io/bukowo/) mógł łowić ryby w stawie. Jego kawałek zaczynał się tam, gdzie do wody dochodziły grunty Platendienst. Kończył się przy starej przegrodzie. Tam usypano świeży kopiec. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -72,13 +72,11 @@ Berlińska gazeta zapowiada licytację Jakobsdorff z folwarkami, wśród nich P
 
 ### Bez parafii
 
-W 1836 roku urząd zauważył, że katolicy z Mąkowa i Platendienst nie należą do żadnego kościoła. Wysłuchano mieszkańców i przypisano ich do [Dębnicy](https://adamzorib.github.io/debnica/). Ksiądz miał dostawać korzec zboża z każdego łanu. [14](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=445) Pięć lat później ewangelików przypisano do [Starego Gronowa](https://adamzorib.github.io/stare-gronowo/), wtedy Grunau. [15](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=662)
-
-W 1570 roku wieś należała do parafii w Mosinach. [4](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n237/mode/1up) W 1789 roku spis podał kościół w Ogorzelinach. [9](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=317) Jak to się stało, że potem nie było żadnego, nie wiemy.
+W 1570 roku wieś należała do parafii w Mosinach. [4](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n237/mode/1up) W 1789 roku spis podał kościół w Ogorzelinach. [9](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=317) W 1836 roku urząd zauważył jednak, że katolicy z Mąkowa i Platendienst nie należą do żadnego kościoła. Jak do tego doszło, nie wiemy. Wysłuchano mieszkańców i przypisano ich do [Dębnicy](https://adamzorib.github.io/debnica/). Ksiądz miał dostawać korzec zboża z każdego łanu. [14](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=445) Pięć lat później ewangelików przypisano do [Starego Gronowa](https://adamzorib.github.io/stare-gronowo/), wtedy Grunau. [15](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=662)
 
 ### Sąd pana
 
-W państwach niemieckich prawo sądzenia często należało do ziemi. Kto kupił dobra, dostawał je razem z nimi. [85](http://www.zeno.org/nid/20000852112) Własny sąd miały też dobra Platendienst. W styczniu 1839 roku urzędowe pismo podało, że jego sprawy przejmuje na razie sąd w [Debrznie](https://adamzorib.github.io/debrzno/). [84](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7TC4ZEBUBK3U22ZNQXRDRLCZNWQBBOZF?issuepage=3) Dlaczego, nie wiemy.
+W państwach niemieckich prawo sądzenia często należało do ziemi. Kto kupił dobra, dostawał je razem z nimi. [84](http://www.zeno.org/nid/20000852112) Własny sąd miały też dobra Platendienst. W styczniu 1839 roku urzędowe pismo podało, że jego sprawy przejmuje na razie sąd w [Debrznie](https://adamzorib.github.io/debrzno/). [83](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7TC4ZEBUBK3U22ZNQXRDRLCZNWQBBOZF?issuepage=3) Dlaczego, nie wiemy.
 
 ### Wyspa
 
@@ -86,19 +84,23 @@ W 1818 roku z powiatu chojnickiego wydzielono człuchowski. [36](https://de.w
 
 Dlaczego tak je podzielono? Najpewniej dlatego, że należały do jednych dóbr z Jakobsdorf. To nasz wniosek, bo dokumentu nie znamy.
 
-Wyspa zniknęła 1 grudnia 1919 roku. [36](https://de.wikipedia.org/wiki/Kreis_Schlochau) Chojnice miały wkrótce przejść do Polski, a Platendienst zostawał w Niemczech.
+Wyspa zniknęła 1 grudnia 1919 roku. [36](https://de.wikipedia.org/wiki/Kreis_Schlochau) Chojnice miały wkrótce przejść do Polski, a Platendienst zostawał w Niemczech. W 1925 roku należał już do gminy Mosiny. [40](http://web.archive.org/web/2016/http://gemeinde.mossin.kreis-schlochau.de/)
 
 ## 1846–1945 · Numer 22
 
 Prawie sto lat dwór należał do rodziny Witte. Znamy ich z ogłoszeń, list gości i książek telefonicznych.
 
-### Co dostanę, jest moje
+### Pierwszy znany Witte i podejrzana klacz
 
-Witte był tu właścicielem w 1846 roku. W siedmiu domach mieszkało 55 osób. [16](https://www.digitale-sammlungen.de/de/view/bsb10001057?page=104) Rok później, w maju, znaleziono tu klacz podejrzaną o zarazę stadniczą. To ciężka choroba, którą konie przenoszą przy kryciu. W [Chrząstowie](https://adamzorib.github.io/chrzastowo/) zaraza już wybuchła. [80](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=426) Czy klacz z Płonicy naprawdę była chora, nie wiemy. W 1869 roku córka dziedzica Carla Wittego, Paulina Albertina, wychodziła za mąż. Narzeczony nazywał się Theodor Haack. [24](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=154)
+Witte był tu właścicielem w 1846 roku. W siedmiu domach mieszkało 55 osób. [16](https://www.digitale-sammlungen.de/de/view/bsb10001057?page=104) Rok później, w maju, znaleziono tu klacz podejrzaną o zarazę stadniczą. To ciężka choroba, którą konie przenoszą przy kryciu. W [Chrząstowie](https://adamzorib.github.io/chrzastowo/) zaraza już wybuchła. [79](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=426) Czy klacz z Płonicy naprawdę była chora, nie wiemy.
 
 ![„Verdächtige Stute”](assets/u_klacz1847.webp)
 
-Po polsku: podejrzana klacz. Punkt VIII mówi o Chrząstowie, punkt IX o Płonicy, czyli Platendienst. [80](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=426)
+Po polsku: podejrzana klacz. Punkt VIII mówi o Chrząstowie, punkt IX o Płonicy, czyli Platendienst. [79](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=426)
+
+### Co dostanę, jest moje
+
+W 1869 roku córka dziedzica Carla Wittego, Paulina Albertina, wychodziła za mąż. Narzeczony nazywał się Theodor Haack. [24](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=154)
 
 15 marca, jeszcze przed ślubem, podpisali w Chojnicach umowę. Majątki miały zostać osobne. Wszystko, co Paulina dostanie w prezencie, w spadku albo dzięki szczęśliwemu trafowi, miało być jej. Ojciec był przy tym i wyraził zgodę. [24](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=154)
 
@@ -110,13 +112,13 @@ Wiemy o tym dzięki przeprowadzce. W 1885 roku małżeństwo mieszkało już 
 
 ### Ci, którzy wyjechali
 
-Johann Gottlieb Dobberstein z Platendienst skończył seminarium w Malborku. W grudniu 1833 roku ogłoszono, że może zostać nauczycielem. [13](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=13) W samej wsi nie miałby gdzie uczyć. W 1868 roku dzieci chodziły do szkoły w Dębnicy. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/plonica-cmentarz.html) Trzy lata po ogłoszeniu Johann Gottlieb Dobberstein dostał stałą posadę w Pottlitz. Dziś to Potulice koło Złotowa. To najpewniej ten sam człowiek. [72](https://www.digitale-sammlungen.de/de/view/bsb10014909?page=181)
+Johann Gottlieb Dobberstein z Platendienst skończył seminarium w Malborku. W grudniu 1833 roku ogłoszono, że może zostać nauczycielem. [13](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=13) Trzy lata później Johann Gottlieb Dobberstein dostał stałą posadę w Pottlitz. Dziś to Potulice koło Złotowa. To najpewniej ten sam człowiek. [71](https://www.digitale-sammlungen.de/de/view/bsb10014909?page=181) W Platendienst nie miałby gdzie uczyć. Jeszcze w 1868 roku dzieci chodziły stąd do szkoły w Dębnicy. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/plonica-cmentarz.html)
 
 ![Trzeci na liście](assets/seminarzysta-1834.webp)
 
 Johann Gottlieb Dobberstein może zostać nauczycielem. Z wycinka usunięto środek listy. [13](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=13)
 
-Johann Roeding poszedł na wojnę z Francją. W lutym 1871 roku gazeta ze Szczecina wydrukowała go na liście rannych. Odłamek granatu trafił go w głowę. Rana była lekka. [73](https://archive.org/details/jbc.bj.uj.edu.pl.0034_NDIGCZAS042923_103065622/page/n2) Gazeta z Kolonii podała też miejsce i dzień: na wysuniętych posterunkach pod Belfortem, 4 stycznia. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q4P4TFPDNFHDTUIURF2QUMD3WRIIRCEF?issuepage=4)
+Johann Roeding poszedł na wojnę z Francją. W lutym 1871 roku gazeta ze Szczecina wydrukowała go na liście rannych. Odłamek granatu trafił go w głowę. Rana była lekka. [72](https://archive.org/details/jbc.bj.uj.edu.pl.0034_NDIGCZAS042923_103065622/page/n2) Gazeta z Kolonii podała też miejsce i dzień: na wysuniętych posterunkach pod Belfortem, 4 stycznia. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q4P4TFPDNFHDTUIURF2QUMD3WRIIRCEF?issuepage=4)
 
 Hermann Steffen urodził się tu 22 grudnia 1859 roku. Wpis o nim trafił do książki o niemieckich osadnikach na Wołyniu, dziś w Ukrainie. Zapisano, że był gospodarzem i stolarzem. [17](https://archive.org/details/wolhynischestage0000kara) Znamy tylko urywek tego zapisu.
 
@@ -134,13 +136,13 @@ Statut związku łąkowego. Pod numerem IV czterej właściciele łąk z Platen
 
 ### Witte wśród przysięgłych
 
-W piątek 18 lutego 1881 roku w Szczecinku spłonęła synagoga. [87](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KTQNCYBBEOZR5VGZJAHWIXVFH2CSJEIE?issuepage=5) Kilka dni wcześniej przemawiał tam Ernst Henrici z Berlina, który podburzał ludzi przeciw Żydom. [89](https://de.wikisource.org/wiki/Seite:Friedlaender-Kulturhistorische_Kriminal-Prozesse-Band_1_(1908).djvu/46) O podpalenie oskarżono jednak samych Żydów. Jesienią 1883 roku sąd w Koszalinie skazał czterech. Dwóch za pomoc przy podpaleniu, dwóch za to, że nie zawiadomili władz. Samego podpalenia przysięgli im nie przypisali. Wyższy sąd ten wyrok uchylił i kazał sądzić od nowa, w Chojnicach. [87](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KTQNCYBBEOZR5VGZJAHWIXVFH2CSJEIE?issuepage=5)
+W piątek 18 lutego 1881 roku w Szczecinku spłonęła synagoga. [86](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KTQNCYBBEOZR5VGZJAHWIXVFH2CSJEIE?issuepage=5) Kilka dni wcześniej przemawiał tam Ernst Henrici z Berlina, który podburzał ludzi przeciw Żydom. [88](https://de.wikisource.org/wiki/Seite:Friedlaender-Kulturhistorische_Kriminal-Prozesse-Band_1_(1908).djvu/46) O podpalenie oskarżono jednak samych Żydów. Jesienią 1883 roku sąd w Koszalinie skazał czterech. Dwóch za pomoc przy podpaleniu, dwóch za to, że nie zawiadomili władz. Samego podpalenia przysięgli im nie przypisali. Wyższy sąd ten wyrok uchylił i kazał sądzić od nowa, w Chojnicach. [86](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KTQNCYBBEOZR5VGZJAHWIXVFH2CSJEIE?issuepage=5)
 
-Nowy proces zaczął się 29 lutego 1884 roku. [87](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KTQNCYBBEOZR5VGZJAHWIXVFH2CSJEIE?issuepage=5) Jednym z dwunastu wylosowanych przysięgłych był Julius Witte z Płonicy. Drugi, Döpke, przyjechał najpewniej z [Bukowa](https://adamzorib.github.io/bukowo/). [86](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OA2IZHQODKVTPWI23F5BS5H7AFTPSCWZ?issuepage=2) Prokurator chciał, żeby uznali winę wszystkich oskarżonych. Na początku marca wszystkich uniewinniono. [88](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4CKV3ZTXETGSNBSUIG3U2I6OHVHZWZXA?issuepage=2) [89](https://de.wikisource.org/wiki/Seite:Friedlaender-Kulturhistorische_Kriminal-Prozesse-Band_1_(1908).djvu/46) Oskarżenie, że Żydzi sami spalili swoją synagogę, było fałszywe. Jak głosował Witte, nie wiemy.
+Nowy proces zaczął się 29 lutego 1884 roku. [86](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KTQNCYBBEOZR5VGZJAHWIXVFH2CSJEIE?issuepage=5) Jednym z dwunastu wylosowanych przysięgłych był Julius Witte z Płonicy. Drugi, Döpke, przyjechał najpewniej z [Bukowa](https://adamzorib.github.io/bukowo/). [85](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OA2IZHQODKVTPWI23F5BS5H7AFTPSCWZ?issuepage=2) Prokurator chciał, żeby uznali winę wszystkich oskarżonych. Na początku marca wszystkich uniewinniono. [87](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4CKV3ZTXETGSNBSUIG3U2I6OHVHZWZXA?issuepage=2) [88](https://de.wikisource.org/wiki/Seite:Friedlaender-Kulturhistorische_Kriminal-Prozesse-Band_1_(1908).djvu/46) Oskarżenie, że Żydzi sami spalili swoją synagogę, było fałszywe. Jak głosował Witte, nie wiemy.
 
-### Także muzyki
+### Nauczycielka dla dwóch córek
 
-Dziedzic Witte był w 1886 i 1892 roku zastępcą naczelnika okręgu. [77](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=462) [78](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=758) Jeździł też do wód. W 1878 i 1881 roku był w Bad Kissingen w Bawarii, oba razy w Hôtel Zapf. [22](https://www.digitale-sammlungen.de/de/view/bsb11364101?page=112) [23](https://www.digitale-sammlungen.de/de/view/bsb11474068?page=95)
+Dziedzic Witte jeździł do wód. W 1878 i 1881 roku był w Bad Kissingen w Bawarii, oba razy w Hôtel Zapf. [22](https://www.digitale-sammlungen.de/de/view/bsb11364101?page=112) [23](https://www.digitale-sammlungen.de/de/view/bsb11474068?page=95) W 1886 i 1892 roku był zastępcą naczelnika okręgu. [76](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=462) [77](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=758)
 
 W 1892 roku dał ogłoszenie do tygodnika „Daheim”. Szukał od października wychowawczyni z egzaminem, ewangeliczki. Miał dwie córki, dziesięcioletnią i sześcioletnią. Nauczycielka powinna była umieć uczyć „także muzyki”. [27](https://www.digitale-sammlungen.de/de/view/bsb11464038?page=698)
 
@@ -150,7 +152,7 @@ Witte szuka wychowawczyni, która umie też uczyć muzyki. [27](https://www.digi
 
 ### Król rozwiązuje gminę
 
-Obok dworu była osobna gmina wiejska. Bardzo mała. W 1871 roku miała 20 mieszkańców, [19](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=216) w 1885 roku 26, [6](https://poewangelicku.pl/przewodnik/dziedzictwo/plonica-cmentarz.html) a w 1892 roku 24. [31](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) Razem z dworem w 1868 roku stało tu siedem domów i mieszkało 65 osób. [5](https://polona.pl/preview/7bac628c-0401-40af-90c1-1f33853574fa) 8 września 1893 roku król Wilhelm II kazał małą gminę rozwiązać. Od 1 listopada jej grunty należały do obszaru dworu. [28](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=543) [29](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=587)
+Obok dworu była osobna gmina wiejska. Bardzo mała. W 1871 roku miała 20 mieszkańców, [19](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=216) w 1885 roku 26, [6](https://poewangelicku.pl/przewodnik/dziedzictwo/plonica-cmentarz.html) a w 1892 roku 24. [31](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) 8 września 1893 roku król Wilhelm II kazał małą gminę rozwiązać. Od 1 listopada jej grunty należały do obszaru dworu. [28](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=543) [29](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=587)
 
 ![Koniec gminy](assets/koniec-gminy-1893.webp)
 
@@ -160,71 +162,73 @@ Co się stało z Gabrielami i Siegiem, nie wiemy. Może Witte wykupił ich zie
 
 ### Śmierć dziedzica
 
-Na początku grudnia 1895 roku gazeta z Elbląga podała, że zmarł Julius Witte, dziedzic z Platendienst. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.285.13757853/page/n2) Arnold Witte, następny dziedzic, miał wtedy sześć lat. Julius był pewnie jego ojcem. [35](https://archive.org/details/kpbc.umk.pl.644_Danzig_programm_1909_001_227127)
+Na początku grudnia 1895 roku gazeta z Elbląga podała, że zmarł Julius Witte, dziedzic z Platendienst. [73](https://archive.org/details/dlibra.bibliotekaelblaska.pl.285.13757853/page/n2) Arnold Witte, następny dziedzic, miał wtedy sześć lat. Julius był pewnie jego ojcem. [35](https://archive.org/details/kpbc.umk.pl.644_Danzig_programm_1909_001_227127)
 
-W lutym 1896 roku inspektor z majątku, M. Schnabel, szukał już innej pracy. Najchętniej tam, gdzie jest gorzelnia i tuczy się bydło. [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_037_257470/page/n5) Pod koniec roku dworem rządził zarządca Robe. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_292_257858/page/n3)
+W lutym 1896 roku inspektor z majątku, M. Schnabel, szukał już innej pracy. Najchętniej tam, gdzie jest gorzelnia i tuczy się bydło. [74](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_037_257470/page/n5) Pod koniec roku dworem rządził zarządca Robe. [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_292_257858/page/n3)
 
 ### Dziesięć tysięcy marek
 
-W grudniu 1896 roku ktoś szukał przez gazetę Ottona Robego. Był pomocnikiem w handlu i do lutego 1893 roku pracował w Królewcu. Czekał na niego spadek, 10 000 marek. Miał się zgłosić do C. Robego, zarządcy w Platendienst. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_292_257858/page/n3)
+W grudniu 1896 roku ktoś szukał przez gazetę Ottona Robego. Był pomocnikiem w handlu i do lutego 1893 roku pracował w Królewcu. Czekał na niego spadek, 10 000 marek. Miał się zgłosić do C. Robego, zarządcy w Platendienst. [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_292_257858/page/n3)
 
 ![Spadek czeka](assets/robe-1896.webp)
 
-Ogłoszenie z gazety z Grudziądza. Otto Robe ma się zgłosić po 10 000 marek do zarządcy w Platendienst. Grudzień 1896 roku. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_292_257858/page/n3)
+Ogłoszenie z gazety z Grudziądza. Otto Robe ma się zgłosić po 10 000 marek do zarządcy w Platendienst. Grudzień 1896 roku. [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_292_257858/page/n3)
 
 Nazwisko mieli to samo, więc pewnie byli rodziną. Czy Otto przeczytał ogłoszenie, nie wiemy.
 
 ### Który siewnik?
 
-W marcu 1898 roku zarządca Robe zapytał przez gazetę innych rolników, który siewnik jest „najlepszy pod każdym względem”. Opisał przy tym tutejsze pola: teren równy, ziemia dobra, średnia, „plenna”. [90](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RUFRBNLFXJZANTHKDX24N2DVSCXONR4H?issuepage=9)
+W marcu 1898 roku zarządca Robe zapytał przez gazetę innych rolników, który siewnik jest „najlepszy pod każdym względem”. Opisał przy tym tutejsze pola: teren równy, ziemia dobra, średnia, „plenna”. [89](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RUFRBNLFXJZANTHKDX24N2DVSCXONR4H?issuepage=9)
 
 ![„Welche Drillmaschine?”](assets/u_siewnik1898.webp)
 
-Pytanie zarządcy Robego do innych rolników, marzec 1898 roku. Drillmaschine to siewnik. [90](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RUFRBNLFXJZANTHKDX24N2DVSCXONR4H?issuepage=9)
+Pytanie zarządcy Robego do innych rolników, marzec 1898 roku. Drillmaschine to siewnik. [89](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RUFRBNLFXJZANTHKDX24N2DVSCXONR4H?issuepage=9)
 
 ### Gołębie jaja
 
 W lipcu 1899 roku spadł tu grad wielki jak gołębie jaja. Zniszczył też pola w [Mosinach](https://adamzorib.github.io/mosiny/) i Bukowie. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
 
-### Prezes z Platendienst
+### Majątek w liczbach
 
-W lipcu 1906 roku rolnicy z [Mosin](https://adamzorib.github.io/mosiny/) i okolicy założyli spółdzielnię mleczarską. Chcieli razem przerabiać i sprzedawać mleko. Na jej czele stanął Franz Purwien, zarządca z Platendienst. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MDISNVJCFT3VV33LU6M4JDYLOTWZM2BB?issuepage=15) Trzy lata wcześniej majątkiem rządził jeszcze Robe. [33](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n151/mode/1up)
+W 1903 roku dwór nadal należał do spadkobierców Wittego. Rządził nim wciąż zarządca Robe. Majątek miał 242 hektary. Było w nim dwadzieścia koni, 37 krów i 473 owce. [33](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n151/mode/1up)
+
+### Mleczarnia w Mosinach
+
+W lipcu 1906 roku rolnicy z [Mosin](https://adamzorib.github.io/mosiny/) i okolicy założyli spółdzielnię mleczarską. Chcieli razem przerabiać i sprzedawać mleko. Na jej czele stanął Franz Purwien, zarządca z Platendienst. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MDISNVJCFT3VV33LU6M4JDYLOTWZM2BB?issuepage=15)
 
 ### Ten sam numer
 
-W 1903 roku dwór nadal należał do spadkobierców Wittego. Rządził nim wciąż zarządca Robe. W majątku było dwadzieścia koni, 37 krów i 473 owce. [33](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n151/mode/1up)
+Arnold Witte urodził się w Platendienst 1 lipca 1889 roku. Jesienią 1908 roku skończył gimnazjum w Gdańsku. Ojciec już nie żył. Jako przyszły zawód Arnold podał rolnictwo. [35](https://archive.org/details/kpbc.umk.pl.644_Danzig_programm_1909_001_227127) W 1912 roku majątek był jego, a zarządzał nim R. Jaeckel. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/plonica-cmentarz.html)
 
-Arnold Witte urodził się w Platendienst 1 lipca 1889 roku. Jesienią 1908 roku skończył gimnazjum w Gdańsku. Ojciec już nie żył. Jako przyszły zawód Arnold podał rolnictwo. [35](https://archive.org/details/kpbc.umk.pl.644_Danzig_programm_1909_001_227127) W 1912 roku majątek był jego. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/plonica-cmentarz.html)
-
-W książce telefonicznej z 1914 roku ma numer 22. [39](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up) W książce z 1942 roku stoi: „22 Witte, A., Landw., Platendienst”. [42](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1149/mode/1up) To najpewniej ten sam człowiek. Minęło dwadzieścia osiem lat i zaczęła się druga wojna, a numer się nie zmienił.
+W książce telefonicznej z 1914 roku ma numer 22. [39](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up) W książce z 1942 roku stoi: „22 Witte, A., Landw., Platendienst”. [42](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1149/mode/1up) To najpewniej ten sam człowiek.
 
 ![Numer 22](assets/telefon-1914-1942.webp)
 
 U góry książka telefoniczna z 1914 roku, niżej z 1942. Złożone z dwóch książek. [39](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up) [42](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1149/mode/1up)
 
-W czasie pierwszej wojny, w maju 1917 roku, na listę strat trafił Franz Schwarz z Platendienst. Był ranny. [37](https://doi.org/10.5281/zenodo.18330751)
+### Dwór w czasie pierwszej wojny
 
-W 1925 roku Platendienst należał już do gminy Mosiny. [40](http://web.archive.org/web/2016/http://gemeinde.mossin.kreis-schlochau.de/)
-
-### Dojarz z własnymi ludźmi
-
-W czasie pierwszej wojny dwór szukał ludzi przez gazetę. We wrześniu 1915 roku chodziło o zarządcę, który poprowadzi gospodarstwo na tysiącu mórg. [91](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MYVF4BYBHBTUT7MOIQ4GLHSPIUJ66JV5?issuepage=8) W czerwcu 1917 roku Witte potrzebował dojarza do około czterdziestu krów i sześćdziesięciu sztuk młodego bydła. Dojarz miał przyjść „najlepiej z własnymi ludźmi”. [92](https://www.deutsche-digitale-bibliothek.de/newspaper/item/73MZN4I44FS2R4733ZSPJ54DSP42PENT?issuepage=7)
+W czasie pierwszej wojny dwór szukał ludzi przez gazetę. We wrześniu 1915 roku chodziło o zarządcę, który poprowadzi gospodarstwo na tysiącu mórg. [90](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MYVF4BYBHBTUT7MOIQ4GLHSPIUJ66JV5?issuepage=8) W maju 1917 roku na listę strat trafił Franz Schwarz z Platendienst. Był ranny. [37](https://doi.org/10.5281/zenodo.18330751) W czerwcu Witte potrzebował dojarza do około czterdziestu krów i sześćdziesięciu sztuk młodego bydła. Dojarz miał przyjść „najlepiej z własnymi ludźmi”. [91](https://www.deutsche-digitale-bibliothek.de/newspaper/item/73MZN4I44FS2R4733ZSPJ54DSP42PENT?issuepage=7)
 
 ### Konno do Dortmundu
 
-29 września 1926 roku z Insterburga w Prusach Wschodnich ruszyła grupa jeźdźców. Jechali na turniej do Dortmundu, na drugi koniec Niemiec. Przez polskie Pomorze konie przewieziono pociągiem. Potem jeźdźcy mieli znowu wsiąść na siodła. Gazeta wydrukowała zapowiedzianą trasę. Pierwsza na niej jest Płonica, a zaraz po niej [Lędyczek](https://adamzorib.github.io/ledyczek/). [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HSKZPICTVBUXBAH2J7CB37CJQ3TWON7K?issuepage=4)
+29 września 1926 roku z Insterburga w Prusach Wschodnich ruszyła grupa jeźdźców. Jechali na turniej do Dortmundu, na drugi koniec Niemiec. Przez polskie Pomorze konie przewieziono pociągiem. Potem jeźdźcy mieli znowu wsiąść na siodła. Gazeta wydrukowała zapowiedzianą trasę. Pierwsza na niej jest Płonica, a zaraz po niej [Lędyczek](https://adamzorib.github.io/ledyczek/). [93](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HSKZPICTVBUXBAH2J7CB37CJQ3TWON7K?issuepage=4)
 
 ![„Platendienst, Landeck, Ratzebuhr”](assets/u_trasa1926.webp)
 
-Zapowiedziana trasa jazdy do Dortmundu, październik 1926 roku. Płonica jest pierwsza po korytarzu. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HSKZPICTVBUXBAH2J7CB37CJQ3TWON7K?issuepage=4)
+Zapowiedziana trasa jazdy do Dortmundu, październik 1926 roku. Płonica jest pierwsza po korytarzu. [93](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HSKZPICTVBUXBAH2J7CB37CJQ3TWON7K?issuepage=4)
 
-Było ich dziewięciu: dwaj dawni oficerowie i siedmiu młodych z wiejskich klubów jeździeckich, od dziewiętnastu do dwudziestu pięciu lat. Bagaż jechał za nimi wozem. Ruszali koło ósmej rano, koło czwartej szukali noclegu. Dziennie robili przeciętnie 53 kilometry. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L5GDAE4HQCH6AA6GL44ZDK3XUZSHFI4E?issuepage=8) 25 października byli w Dortmundzie. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PTIA73BR2OAZUO76ZE47B5HZQCDQTRFK?issuepage=2)
+Było ich dziewięciu: dwaj dawni oficerowie i siedmiu młodych z wiejskich klubów jeździeckich, od dziewiętnastu do dwudziestu pięciu lat. Bagaż jechał za nimi wozem. Ruszali koło ósmej rano, koło czwartej szukali noclegu. Dziennie robili przeciętnie 53 kilometry. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L5GDAE4HQCH6AA6GL44ZDK3XUZSHFI4E?issuepage=8) 25 października byli w Dortmundzie. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PTIA73BR2OAZUO76ZE47B5HZQCDQTRFK?issuepage=2)
 
-To plan trasy, a nie relacja. Późniejsza gazeta wymienia [Wierzchowo](https://adamzorib.github.io/wierzchowo/), pobliską stację przy granicy. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L5GDAE4HQCH6AA6GL44ZDK3XUZSHFI4E?issuepage=8) Czy jeźdźcy naprawdę przejechali przez Płonicę, nie wiemy.
+To plan trasy, a nie relacja. Późniejsza gazeta wymienia [Wierzchowo](https://adamzorib.github.io/wierzchowo/), pobliską stację przy granicy. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L5GDAE4HQCH6AA6GL44ZDK3XUZSHFI4E?issuepage=8) Czy jeźdźcy naprawdę przejechali przez Płonicę, nie wiemy.
 
-### Witte w zarządach
+### Witte w kasach rolników
 
-Arnold Witte zajmował się też pieniędzmi sąsiadów. W 1921 roku dziedzic A. Witte, najpewniej on, wszedł do zarządu kasy [w Mosinach](https://adamzorib.github.io/mosiny/#kasa1921). [93](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X2VXSVAPWN6JU5PWDFQOP6G3ZPZJ3LRB?issuepage=28) 6 lipca 1929 roku sąd zapisał, że Arnold Witte wszedł do zarządu kasy rolniczej w Złotowie. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JGTTFMBESKWBAM35I45AOXNSM7GR6Y7Z?issuepage=11) Co się tu działo w 1945 roku i co się stało z Arnoldem, nie wiemy. Sąsiednie wsie, [Bukowo](https://adamzorib.github.io/bukowo/), [Dębnicę](https://adamzorib.github.io/debnica/) i Mosiny, zajęła 24 lutego 1945 roku radziecka 19. Armia. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+Arnold Witte zajmował się też pieniędzmi sąsiadów. W 1921 roku dziedzic A. Witte, najpewniej on, wszedł do zarządu kasy [w Mosinach](https://adamzorib.github.io/mosiny/#kasa1921). [92](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X2VXSVAPWN6JU5PWDFQOP6G3ZPZJ3LRB?issuepage=28) 6 lipca 1929 roku sąd zapisał, że Arnold Witte wszedł do zarządu kasy rolniczej w Złotowie. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JGTTFMBESKWBAM35I45AOXNSM7GR6Y7Z?issuepage=11)
+
+### Wojsko radzieckie w okolicy
+
+Co się działo w Płonicy w 1945 roku i co się stało z Arnoldem, dziedzicem, nie wiemy. Sąsiednie wsie, [Bukowo](https://adamzorib.github.io/bukowo/), [Dębnicę](https://adamzorib.github.io/debnica/) i Mosiny, zajęła 24 lutego 1945 roku radziecka 19. armia. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 ## 1945–1990 · Do szkoły dyliżansem
 
@@ -236,7 +240,7 @@ W kwietniu 1947 roku ogłoszono nazwę Płonica. [43](https://archive.org/deta
 
 Skąd wzięto nazwę Płonica, źródła nie mówią.
 
-### Leks został
+### Leks z Nowej Huty
 
 W 1954 roku przyjechali tu młodzi ludzie z zaciągu pionierskiego. Obiecywano im złote góry. „Kiedy inni sprawdzili, że obiecywane im złote góry są po prostu górą gnoju, i prysnęli gdzie się da”, został między innymi Leks, formierz z Nowej Huty. Najpierw pracował w Płonicy, potem w Bukowie. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66383)
 
@@ -244,9 +248,11 @@ W 1967 roku był oborowym. Dziennikarz przepisał jego rozkład dnia. Od czwar
 
 ### Ślusarz na liście
 
-W 1965 roku gazeta wydrukowała listę kandydatów do Wojewódzkiej Rady Narodowej. W okręgu człuchowskim było siedem nazwisk. Trzeci był Stefan Lewandowski, ślusarz z PGR w Płonicy. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65824) W 1969 roku znów kandydował. Tym razem był ostatni, dziewiąty. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69820) Czy został radnym, nie wiemy.
+W 1965 roku gazeta wydrukowała listę kandydatów do Wojewódzkiej Rady Narodowej. W okręgu człuchowskim było siedem nazwisk. Trzeci był Stefan Lewandowski, ślusarz z PGR w Płonicy. [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65824) W 1969 roku znów kandydował. Tym razem był ostatni, dziewiąty. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69820) Czy został radnym, nie wiemy.
 
-W styczniu 1967 roku w gromadzie Mosiny powstał zespół rolny. Należało do niego dziewięć osób, między innymi agronom, zootechnik i dyrektorzy PGR w Bukowie i Płonicy. Spotykali się raz w miesiącu. Zawsze zapraszano też sołtysów. [82](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66693)
+### Zespół rolny
+
+W styczniu 1967 roku w gromadzie Mosiny powstał zespół rolny. Należało do niego dziewięć osób, między innymi agronom, zootechnik i dyrektorzy PGR w Bukowie i Płonicy. Spotykali się raz w miesiącu. Zawsze zapraszano też sołtysów. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66693)
 
 ### Dyliżans
 
@@ -254,17 +260,17 @@ W lutym 1969 roku gazeta wydrukowała zdjęcie. Dzieci pracowników PGR Płoni
 
 ### Czy ziemia jest licha
 
-W 1356 roku pisano, że rola jest licha. W 1970 roku zbadano ziemię PGR Płonica. Pól było 724 hektary, ponad dwa razy więcej niż w dawnym dworze. Klasę piątą, czyli słabą, miały 254 hektary. Czwartą 282 hektary. Najlepsza ziemia, trzeciej klasy, zajmowała 188 hektarów. [46](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) Tylko co trzeci hektar był więc naprawdę słaby.
+W 1356 roku pisano, że rola jest licha. W 1970 roku zbadano ziemię PGR Płonica. Pól było 724 hektary. Cały dawny dwór miał w 1903 roku 242 hektary. [33](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n151/mode/1up) Klasę piątą, czyli słabą, miały 254 hektary. Czwartą 282 hektary. Najlepsza ziemia, trzeciej klasy, zajmowała 188 hektarów. [46](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) Tylko co trzeci hektar był więc naprawdę słaby.
 
 ### Rozlane mleko
 
 Na początku lat siedemdziesiątych gospodarstwo w Płonicy przejął PGR Bukowo. Droga między nimi była tak zła, że mówiono o tym na zebraniu. „Aż żal patrzeć, jak się po drodze mleko rozlewa”. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71528)
 
-## 2000–2006 · Zeszyt w sklepie
+## 2000–2005 · Zeszyt w sklepie
 
 Po likwidacji PGR pracę stracili prawie wszyscy. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67609)
 
-### Pięć kur
+### Po upadku PGR
 
 W styczniu 2000 roku przyjechał dziennikarz Piotr Furtak. Młody mężczyzna naprawiał samochód. „Miałem 20 kur, w tej chwili zostało tylko pięć, resztę rozkradli”, powiedział. Z pustych budynków PGR ludzie rozbierali dachy na opał. Za domami leżały hałdy śmieci. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59837)
 
@@ -280,45 +286,51 @@ We wrześniu 2000 roku, przed wyborami prezydenckimi, przyjechał Jarosław Kal
 
 Gmina też miała dla niego prezent. Podarowała mu kosiarkę, „żeby mógł wykosić wszystkich konkurentów”. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59931)
 
-### Zeszyt
+### Zeszyt znów pełny
 
-Minął rok. Gazeta przypomniała, że jeden z kandydatów „wyczyścił zeszyt” i zapłacił wszystkie długi. Nazwiska nie podała. We wrześniu 2001 roku zeszyt znów był pełny. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67609)
+We wrześniu 2001 roku gazeta przypomniała, że jeden z kandydatów na prezydenta „wyczyścił zeszyt” i zapłacił wszystkie długi w sklepie. Nazwiska nie podała. Zeszyt znów był pełny. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67609)
 
-### Trzy tygodnie zimy
+### Zaspy na drodze z Bukowa
 
-Na początku 2002 roku śnieg odciął od świata większość miejscowości powiatu. Droga z Bukowa do Płonicy była jedną z najbardziej zasypanych. Zaspy sięgały dwóch metrów. Jeden z ciągników z pługiem pracował na drogach powiatu 31 godzin bez przerwy. Zmieniali się tylko kierowcy. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67387)
+Na początku 2002 roku śnieg odciął od świata większość miejscowości powiatu. Droga z Bukowa do Płonicy była jedną z najbardziej zasypanych. Zaspy sięgały dwóch metrów. Jeden z ciągników z pługiem pracował na drogach powiatu 31 godzin bez przerwy. Zmieniali się tylko kierowcy. [102](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67387)
 
-### Piąte koło
+### Szkolny autobus
+
+W lutym 2002 roku gazeta napisała, że po dzieci z Płonicy przyjeżdża już szkolny autobus. Za darmo woził je do szkół w Bukowie i Wierzchowie. Wcześniej jeździły zwykłym autobusem i trzeba było kupować bilety miesięczne. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67389)
+
+### Wieś bez własnego sołtysa
 
 Płonica i Dębnica miały jednego sołtysa. „Jesteśmy jak piąte koło u wozu”, mówił w 2002 roku mieszkaniec Płonicy. „Zawsze byliśmy przyszywani raz tu, raz tam”. Kiedyś wieś należała do sołectwa Bukowo. Dzieci z obu wsi chodziły do różnych szkół, a dorośli do różnych parafii. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67392)
 
-W lutym 2002 roku gazeta napisała, że po dzieci z Płonicy przyjeżdża już szkolny autobus. Za darmo woził je do szkół w Bukowie i Wierzchowie. Wcześniej jeździły zwykłym autobusem i trzeba było kupować bilety miesięczne. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67389)
-
-### Kotłownia
+### Świetlica w dawnej kotłowni
 
 W lutym 2002 roku 133 osoby podpisały petycję. Chciały świetlicy w dawnej kotłowni. Obiecały, że same ją wyremontują. Prosiły tylko o materiały. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391)
 
-W grudniu 2003 roku świetlicę przekazano mieszkańcom. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78235) Pół roku później urzędnik z gminy mówił, że dzielnicowy nie ma tam co robić. Wcześniej jeździł do Płonicy niemal codziennie. Teraz wystarczało raz na dwa tygodnie. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78235) Wieś miała też drużynę piłkarską, Płomień Płonica. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74579) W 2002 roku młodzi piłkarze musieli sami zarobić na ubezpieczenie. Zbierali kamienie u gospodarza. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67392)
+W grudniu 2003 roku świetlicę przekazano mieszkańcom. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78235) Pół roku później urzędnik z gminy mówił, że dzielnicowy nie ma tam co robić. Wcześniej jeździł do Płonicy niemal codziennie. Teraz wystarczało raz na dwa tygodnie. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78235)
 
-Na boisku szło im ciężko. W maju 2004 roku Płomień był ostatni w tabeli. Po dwunastu meczach miał zero punktów. Strzelił 10 bramek, a stracił 64. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232)
+### Płomień Płonica
+
+W 2002 roku młodzi piłkarze ze wsi musieli sami zarobić na ubezpieczenie. Zbierali kamienie u gospodarza. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67392) W 2003 roku wieś miała drużynę Płomień Płonica. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74579)
+
+W maju 2004 roku Płomień był ostatni w tabeli. Po dwunastu meczach miał zero punktów. Strzelił 10 bramek, a stracił 64. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232)
 
 ### Spór o biurowiec
 
-Po PGR w Płonicy zostały między innymi trzy obory, betonowa stodoła i biurowiec. Sprzedawała je Agencja Nieruchomości Rolnych. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81949) Przetarg na biurowiec wyznaczono na 22 lipca 2005 roku. Jedna z mieszkanek też chciała wystartować. Skarżyła się, że datę poznała dopiero od dziennikarzy, a w agencji mówiono jej, że musi kupić całe gospodarstwo. Dozorca terenu już w biurowcu mieszkał i go remontował. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81944)
+Po PGR w Płonicy zostały między innymi trzy obory, betonowa stodoła i biurowiec. Sprzedawała je Agencja Nieruchomości Rolnych. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81949) Przetarg na biurowiec wyznaczono na 22 lipca 2005 roku. Jedna z mieszkanek też chciała wystartować. Skarżyła się, że datę poznała dopiero od dziennikarzy, a w agencji mówiono jej, że musi kupić całe gospodarstwo. Dozorca terenu już w biurowcu mieszkał i go remontował. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81944)
 
-Urzędnik z agencji odpowiedział, że termin można było poznać w gminie, u sołtysa i w oddziale agencji. Remont był bez zgody, na własne ryzyko dozorcy. W przetargu mógł wystartować każdy, a budynek miał dostać ten, kto da więcej. Gmina Człuchów chciała tam wcześniej urządzić mieszkania socjalne, ale agencja się nie zgodziła. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81944)
+Urzędnik z agencji odpowiedział, że termin można było poznać w gminie, u sołtysa i w oddziale agencji. Remont był bez zgody, na własne ryzyko dozorcy. W przetargu mógł wystartować każdy, a budynek miał dostać ten, kto da więcej. Gmina Człuchów chciała tam wcześniej urządzić mieszkania socjalne, ale agencja się nie zgodziła. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81944)
 
-Miesiąc później gazeta wysłuchała dozorcy. Był rolnikiem. Przyjechał z rodziną i pół roku mieszkał w przyczepie kempingowej. Biurowiec, jak mówił, stał pusty siedem lat i dopiero oni wstawili okna. Teraz go kupili i czekali na przetarg na obory. Planował chlewnię i pracę dla dwóch osób. O przetargu, przekonywał, można było przeczytać na tablicy ogłoszeń. „Gdybyśmy tu nie zamieszkali, nie byłoby już nic”, mówił. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81949) Co było dalej, nie wiemy.
+Miesiąc później gazeta wysłuchała dozorcy. Był rolnikiem. Przyjechał z rodziną i pół roku mieszkał w przyczepie kempingowej. Biurowiec, jak mówił, stał pusty siedem lat i dopiero oni wstawili okna. Teraz go kupili i czekali na przetarg na obory. Planował chlewnię i pracę dla dwóch osób. O przetargu, przekonywał, można było przeczytać na tablicy ogłoszeń. „Gdybyśmy tu nie zamieszkali, nie byłoby już nic”, mówił. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81949) Co było dalej, nie wiemy.
 
-### Niebezpieczny zabytek
+### Stara oczyszczalnia
 
-Jesienią 2005 roku kończyła się budowa kanalizacji dla [Dębnicy](https://adamzorib.github.io/debnica/) i Płonicy. Stara oczyszczalnia ścieków w Płonicy miała zniknąć. Od dawna źle działała i była niebezpieczna. Należała do Agencji Nieruchomości Rolnych. Wójt mówił, że na razie teren zabezpieczono taśmą ostrzegawczą. Podobnie było w Jęcznikach Małych. Gazeta dała tytuł „Niebezpieczne zabytki”. [83](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81962)
+Jesienią 2005 roku kończyła się budowa kanalizacji dla [Dębnicy](https://adamzorib.github.io/debnica/) i Płonicy. Stara oczyszczalnia ścieków w Płonicy miała zniknąć. Od dawna źle działała i była niebezpieczna. Należała do Agencji Nieruchomości Rolnych. Wójt mówił, że na razie teren zabezpieczono taśmą ostrzegawczą. Podobnie było w Jęcznikach Małych. Gazeta dała tytuł „Niebezpieczne zabytki”. [82](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81962)
 
 ## Od 2007 · Własny sołtys
 
 Najpierw Płonica wybrała sołtysa sąsiadom. Zaraz potem dostała własnego.
 
-### Pięćdziesiąt do dwudziestu
+### Płonica wybiera sołtysa Dębnicy
 
 W lutym 2007 roku wybierano wspólnego sołtysa [Dębnicy](https://adamzorib.github.io/debnica/#soltys) i Płonicy. Gminny autobus przywiózł około pięćdziesięciu płoniczan. Dębniczan przyszło dwudziestu. „Wyszło na to, że naszego sołtysa wybrali mieszkańcy Płonicy”, powiedziała jedna z kobiet z Dębnicy. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82040)
 
@@ -330,17 +342,17 @@ W 2002 roku mieszkaniec Płonicy mówił, że najważniejsza jest droga do Dę
 
 Sekretarz gminy tłumaczył, że kilometr asfaltu kosztuje ponad milion złotych. „Autostrady tu na pewno nie będzie”. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82272)
 
-Na jesieni 2009 roku gmina poprosiła o pieniądze z państwowego programu. Była siedemnasta na liście, tuż pod kreską. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82463) Pomogły oszczędności innych gmin i powiatów. Ich przetargi wyszły taniej i pieniędzy starczyło także na tę drogę. Dwa kilometry miały kosztować 1,7 miliona złotych, prawie dwa razy mniej, niż zakładano. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82628) Zamiast asfaltu zaplanowano polbruk. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629) Relacji z otwarcia drogi nie znaleźliśmy. W 2010 roku gmina zapowiadała też remont 650 metrów drogi w samej Płonicy, w stronę Bukowa. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82627)
+Na jesieni 2009 roku gmina poprosiła o pieniądze z państwowego programu. Była siedemnasta na liście, tuż pod kreską. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82463) Pomogły oszczędności innych gmin i powiatów. Ich przetargi wyszły taniej i pieniędzy starczyło także na tę drogę. Dwa kilometry miały kosztować 1,7 miliona złotych, prawie dwa razy mniej, niż zakładano. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82628) Zamiast asfaltu zaplanowano polbruk. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629) Relacji z otwarcia drogi nie znaleźliśmy. W 2010 roku gmina zapowiadała też remont 650 metrów drogi w samej Płonicy, w stronę Bukowa. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82627)
 
-Wcześniej doprowadzono do obu wsi kanalizację, siedem i pół kilometra rur. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82630)
+Wcześniej do Dębnicy i Płonicy doprowadzono kanalizację, siedem i pół kilometra rur. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82630)
 
 ### Dziś
 
-W 1910 roku mieszkały tu 63 osoby. [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n41/mode/1up) W 2010 roku 306. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82623) W 2025 roku 243. [67](https://pl.wikipedia.org/wiki/P%C5%82onica_(wojew%C3%B3dztwo_pomorskie)) To prawie cztery razy więcej niż w 1910 roku.
+W 1910 roku mieszkały tu 63 osoby. [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n41/mode/1up) W 2010 roku 306. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82623) W 2025 roku 243. [70](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) To prawie cztery razy więcej niż w 1910 roku.
 
 Po dawnym cmentarzu ewangelickim prawie nie ma śladu. W 1992 roku nie było już nagrobków. Granicę wyznaczał żywopłot z ałyczy. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/plonica-cmentarz.html)
 
-W wykazie zabytków gminy Płonica ma dziewiętnaście stanowisk archeologicznych. [70](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) Cmentarzysko odkryte na żwirowym pagórku jest od 1972 roku w rejestrze zabytków. [70](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
+W wykazie zabytków gminy Płonica ma dziewiętnaście stanowisk archeologicznych. [69](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) Cmentarzysko odkryte na żwirowym pagórku jest od 1972 roku w rejestrze zabytków. [69](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
 
 ### Czego nie wiemy
 
@@ -348,7 +360,7 @@ Nie wiemy, kiedy przyszli tu Wittowie i od kogo kupili dwór. Nie wiemy, co by�
 
 Nie znamy żadnej relacji z 1945 roku. Nie wiemy, kto pierwszy przyjechał po wojnie, kiedy dokładnie powstał i upadł PGR ani kiedy zbudowano bloki. Nie wiemy też, co zostało z dworu.
 
-O latach po wojnie wiemy prawie wszystko z gazet. Gazety przyjeżdżały wtedy, gdy coś się psuło. O zwykłych dniach napisano mało.
+O latach po wojnie wiemy prawie wszystko z gazet.
 
 ## Kalendarium
 
@@ -378,15 +390,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **26 V 1836** — Katolicy przypisani do Dębnicy. [14](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=445)
 
-**I 1839** — Sprawy sądu dziedzica przejmuje na razie sąd w Debrznie. [84](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7TC4ZEBUBK3U22ZNQXRDRLCZNWQBBOZF?issuepage=3)
+**I 1839** — Sprawy sądu dziedzica przejmuje na razie sąd w Debrznie. [83](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7TC4ZEBUBK3U22ZNQXRDRLCZNWQBBOZF?issuepage=3)
 
 **17 IX 1841** — Ewangelicy przypisani do Starego Gronowa. [15](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=662)
 
 **1846** — Dwór należy do Wittego. Siedem domów, 55 osób. [16](https://www.digitale-sammlungen.de/de/view/bsb10001057?page=104)
-
-**V 1847** — Klacz podejrzana o zarazę stadniczą. [80](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=426)
-
-**22 XII 1859** — Rodzi się Hermann Steffen, potem gospodarz i stolarz. [17](https://archive.org/details/wolhynischestage0000kara)
 
 **15 III 1869** — Umowa przedślubna Pauliny Witte. [24](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=154)
 
@@ -394,7 +402,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **9 I 1878** — Landrat pisze o wyspie powiatu chojnickiego. [21](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=981)
 
-**29 II 1884** — Julius Witte przysięgłym w procesie o pożar synagogi w Szczecinku. W marcu fałszywie oskarżeni Żydzi zostają uniewinnieni. [86](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OA2IZHQODKVTPWI23F5BS5H7AFTPSCWZ?issuepage=2) [88](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4CKV3ZTXETGSNBSUIG3U2I6OHVHZWZXA?issuepage=2)
+**29 II 1884** — Julius Witte przysięgłym w procesie o pożar synagogi w Szczecinku. W marcu fałszywie oskarżeni Żydzi zostają uniewinnieni. [85](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OA2IZHQODKVTPWI23F5BS5H7AFTPSCWZ?issuepage=2) [87](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4CKV3ZTXETGSNBSUIG3U2I6OHVHZWZXA?issuepage=2)
 
 **29 IX 1885** — Wyrok na Alberta Martina Schmidta za uchylanie się od wojska. [26](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1715)
 
@@ -402,27 +410,25 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **8 IX 1893** — Król rozwiązuje gminę Platendienst. [28](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=543)
 
-**XII 1895** — Umiera dziedzic Julius Witte. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.285.13757853/page/n2)
+**XII 1895** — Umiera dziedzic Julius Witte. [73](https://archive.org/details/dlibra.bibliotekaelblaska.pl.285.13757853/page/n2)
 
-**XII 1896** — Na Ottona Robego czeka 10 000 marek. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_292_257858/page/n3)
-
-**III 1898** — Zarządca Robe pyta przez gazetę o najlepszy siewnik. [90](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RUFRBNLFXJZANTHKDX24N2DVSCXONR4H?issuepage=9)
+**XII 1896** — Na Ottona Robego czeka 10 000 marek. [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_292_257858/page/n3)
 
 **VII 1899** — Grad wielki jak gołębie jaja. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
 
-**21 VII 1906** — Zarządca Purwien na czele spółdzielni mleczarskiej w Mosinach. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MDISNVJCFT3VV33LU6M4JDYLOTWZM2BB?issuepage=15)
+**1903** — Dwór ma 242 hektary, 37 krów i 473 owce. [33](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n151/mode/1up)
+
+**21 VII 1906** — Zarządca Purwien na czele spółdzielni mleczarskiej w Mosinach. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MDISNVJCFT3VV33LU6M4JDYLOTWZM2BB?issuepage=15)
 
 **1914** — Witte ma telefon numer 22. [39](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up)
 
-**VI 1917** — Witte szuka dojarza do czterdziestu krów. [92](https://www.deutsche-digitale-bibliothek.de/newspaper/item/73MZN4I44FS2R4733ZSPJ54DSP42PENT?issuepage=7)
-
 **1 XII 1919** — Platendienst przechodzi do powiatu człuchowskiego. [36](https://de.wikipedia.org/wiki/Kreis_Schlochau)
 
-**X 1926** — Płonica na trasie jazdy konnej do Dortmundu. To plan, nie relacja. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HSKZPICTVBUXBAH2J7CB37CJQ3TWON7K?issuepage=4)
-
-**6 VII 1929** — Sąd zapisuje Arnolda Wittego w zarządzie kasy w Złotowie. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JGTTFMBESKWBAM35I45AOXNSM7GR6Y7Z?issuepage=11)
+**X 1926** — Płonica na trasie jazdy konnej do Dortmundu. To plan, nie relacja. [93](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HSKZPICTVBUXBAH2J7CB37CJQ3TWON7K?issuepage=4)
 
 **1942** — Witte nadal ma numer 22. [42](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1149/mode/1up)
+
+**24 II 1945** — 19. armia zajmuje sąsiednie wsie: Bukowo, Dębnicę i Mosiny. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 **28 IV 1947** — Pierwszy raz nazwa Płonica. [43](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n15/mode/1up)
 
@@ -432,9 +438,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1954** — Do Płonicy przyjeżdża Leks, formierz z Nowej Huty. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66383)
 
-**1965** — Ślusarz z Płonicy kandyduje do Wojewódzkiej Rady Narodowej. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65824)
+**1965** — Ślusarz z Płonicy kandyduje do Wojewódzkiej Rady Narodowej. [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65824)
 
-**II 1969** — Zdjęcie dyliżansu w gazecie. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69662)
+**II 1969** — Dzieci jeżdżą do szkoły w Bukowie krytym wozem, „dyliżansem”. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69662)
+
+**1970** — Na żwirowym pagórku odkryto bardzo stary cmentarz. [67](http://web.archive.org/web/20200218163541/http://ugczluchow.pl:80/rys-historyczny-debnica.html)
 
 **III 1972** — PGR Bukowo skarży się na drogę do Płonicy. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71528)
 
@@ -444,23 +452,23 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 2001** — Zeszyt z długami znów pełny. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67609)
 
-**I 2002** — Dwumetrowe zaspy na drodze z Bukowa. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67387)
+**I 2002** — Dwumetrowe zaspy na drodze z Bukowa. [102](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67387)
 
-**II 2002** — Gazeta: dzieci jeżdżą do szkół darmowym szkolnym autobusem. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67389)
+**II 2002** — Gazeta: dzieci jeżdżą do szkół darmowym szkolnym autobusem. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67389)
 
 **II 2002** — 133 podpisy w sprawie świetlicy. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391)
 
 **XII 2003** — Świetlica w dawnej kotłowni. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78235)
 
-**VII 2005** — Spór przed przetargiem na dawny biurowiec PGR. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81944)
+**VII 2005** — Spór przed przetargiem na dawny biurowiec PGR. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81944)
 
-**X 2005** — Stara oczyszczalnia ma zniknąć. [83](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81962)
+**X 2005** — Stara oczyszczalnia ma zniknąć. [82](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81962)
 
 **II 2007** — Płoniczanie wybierają sołtysa Dębnicy. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82040)
 
 **III 2007** — Płonica dostaje własne sołectwo. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82623)
 
-**14 V 2010** — Siedem ofert na budowę drogi do Dębnicy. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629)
+**V 2010** — Przetarg na drogę do Dębnicy. Zaplanowano polbruk. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629)
 
 ## Liczby, nazwy, osoby
 
@@ -480,7 +488,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1905 | 77 | 45 ewangelików i 32 katolików. [34](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n46/mode/1up) |
 | 1910 | 63 | Wszyscy poza jedną osobą podali język niemiecki. [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n41/mode/1up) |
 | 2010 | 306 | Liczba z gazety. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82623) |
-| 2025 | 243 | Zameldowani na stałe, dane gminy. [71](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) |
+| 2025 | 243 | Zameldowani na stałe, dane gminy. [70](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) |
 
 ### Imiona i nazwiska
 
@@ -512,7 +520,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Otto Robe** — pomocnik w handlu, szukany z powodu spadku w 1896 roku
 
-**Robe i Jaeckel** — zarządcy majątku na początku XX wieku
+**Robe** — zarządca majątku, w 1896 i jeszcze w 1903 roku
+
+**R. Jaeckel** — zarządca majątku, 1912 rok
 
 **Arnold Witte** — dziedzic, urodzony tu w 1889 roku, numer telefonu 22
 
@@ -530,7 +540,7 @@ Szukaj nazwy *Platendienst*. Do 1919 roku był to *Kreis Konitz*, czyli powiat 
 
 W 1905 roku ewangelicy należeli do parafii w Starym Gronowie, po niemiecku *Grunau*, a katolicy do Człuchowa. Urząd stanu cywilnego był w Zamartem, po niemiecku *Jakobsdorf*. [34](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n46/mode/1up) Małe dzieci chrzczono więc w jednym powiecie, a zapisywano w drugim.
 
-Wspólne dla wszystkich miejscowości pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [69](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich miejscowości pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [68](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -814,121 +824,118 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 66. [Dziennik Bałtycki, dodatek Dziennik Człuchowski, 11 VI 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82630) · PL  
    Kanalizacja Dębnica–Płonica, 7,5 km. — Tekst rozpoznany maszynowo · XII 2026
 
-67. [Płonica (województwo pomorskie), Wikipedia](https://pl.wikipedia.org/wiki/P%C5%82onica_(wojew%C3%B3dztwo_pomorskie)) · PL  
-   Osada i sołectwo w gminie Człuchów, 243 mieszkańców w 2025 r. (za Raportem o stanie gminy), SIMC 0743066. — Opracowanie wtórne · odczyt XII 2026
-
-68. [Rys historyczny Dębnicy (za A. Kisielowskim), strona Urzędu Gminy Człuchów, kopia z 18 II 2020](http://web.archive.org/web/20200218163541/http://ugczluchow.pl:80/rys-historyczny-debnica.html) · PL  
+67. [Rys historyczny Dębnicy (za A. Kisielowskim), strona Urzędu Gminy Człuchów, kopia z 18 II 2020](http://web.archive.org/web/20200218163541/http://ugczluchow.pl:80/rys-historyczny-debnica.html) · PL  
    Cmentarzysko urnowe kultury pomorskiej na żwirowym pagórku koło Płonicy, 1970. — Opracowanie wtórne · odczyt XII 2026
 
-69. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+68. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich miejscowości z portalu. — Sprawdzono ze źródłem · XII 2026
 
-70. [Gminny program opieki nad zabytkami w gminie Człuchów na lata 2021–2024, załącznik do uchwały Rady Gminy Człuchów z 23 IV 2021](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) · PL  
+69. [Gminny program opieki nad zabytkami w gminie Człuchów na lata 2021–2024, załącznik do uchwały Rady Gminy Człuchów z 23 IV 2021](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) · PL  
    Wykaz starych domów, cmentarzy i parków oraz 630 stanowisk archeologicznych w całej gminie. Skan, liczby stanowisk policzyliśmy sami. — Sprawdzono ze źródłem · XII 2026
 
-71. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
+70. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
    Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
 
-72. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1837](https://www.digitale-sammlungen.de/de/view/bsb10014909?page=181) · DE  
+71. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1837](https://www.digitale-sammlungen.de/de/view/bsb10014909?page=181) · DE  
    S. 71, tabela zatwierdzonych nauczycieli: Johann Gottlieb Dobberstein, Pottlitz, Kreis Flatow, 3 grudnia, „definitiv”, wyznanie ewangelickie. — Odczyt ze skanu · XII 2026
 
-73. [Stettiner Zeitung, nr 37, 12 II 1871](https://archive.org/details/jbc.bj.uj.edu.pl.0034_NDIGCZAS042923_103065622/page/n2) · DE  
+72. [Stettiner Zeitung, nr 37, 12 II 1871](https://archive.org/details/jbc.bj.uj.edu.pl.0034_NDIGCZAS042923_103065622/page/n2) · DE  
    Lista strat nr 167–171, 1. połączony pomorski pułk Landwehry, batalion Konitz: Joh. Roeding z Platendienst, Kreis Konitz, lekko ranny odłamkiem granatu w głowę. — Odczyt ze skanu · XII 2026
 
-74. [Altpreußische Zeitung (Elbląg), nr 285, 5 XII 1895](https://archive.org/details/dlibra.bibliotekaelblaska.pl.285.13757853/page/n2) · DE  
+73. [Altpreußische Zeitung (Elbląg), nr 285, 5 XII 1895](https://archive.org/details/dlibra.bibliotekaelblaska.pl.285.13757853/page/n2) · DE  
    Wiadomości rodzinne z innych stron, zmarli: „Herr Rittergutsbesitzer Julius Witte-Platendienst”. — Odczyt ze skanu · XII 2026
 
-75. [Der Gesellige (Grudziądz), nr 37, 13 II 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_037_257470/page/n5) · DE  
+74. [Der Gesellige (Grudziądz), nr 37, 13 II 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_037_257470/page/n5) · DE  
    Ogłoszenie: M. Schnabel, inspektor w majątku Platendienst, szuka posady „als zweiter Beamter” od 15 lutego albo później. — Odczyt ze skanu · XII 2026
 
-76. [Der Gesellige (Grudziądz), nr 292, 12 XII 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_292_257858/page/n3) · DE  
+75. [Der Gesellige (Grudziądz), nr 292, 12 XII 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_292_257858/page/n3) · DE  
    Ogłoszenie nr 3117: Otto Robe, dawny pomocnik handlowy, do lutego 1893 w Królewcu, ma się zgłosić po spadek 10 000 marek do C. Robego, zarządcy w Platendienst. — Odczyt ze skanu · XII 2026
 
-77. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1886](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=462) · DE  
+76. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1886](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=462) · DE  
    Mianowania w powiecie Konitz: 21 VIII 1886 Witte z Platendienst zastępcą naczelnika okręgu Jacobsdorf (Amtsvorsteher-Stellvertreter). — Odczyt ze skanu · XII 2026
 
-78. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1892](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=758) · DE  
+77. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1892](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=758) · DE  
    Mianowania z 10 września 1892: Gutsbesitzer Witte w Platendienst znów zastępcą naczelnika okręgu Jakobsdorf. — Odczyt ze skanu · XII 2026
 
-79. [Dziennik Człuchowski, 21 V 2004](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232) · PL  
+78. [Dziennik Człuchowski, 21 V 2004](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232) · PL  
    Tabela powiatowej klasy „B”, grupa II: LZS Płomień Płonica, 12 meczów, 0 punktów, bramki 10:64; ostatni mecz oddany walkowerem. — Tekst rozpoznany maszynowo · XII 2026
 
-80. [Amtsblatt der Regierung zu Marienwerder (Kwidzyn), 1847](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=426) · DE  
+79. [Amtsblatt der Regierung zu Marienwerder (Kwidzyn), 1847](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=426) · DE  
    Obwieszczenie z 21 maja 1847: w Platendienst klacz podejrzana o zarazę stadniczą. Wyżej obwieszczenie z 17 maja: zaraza wybuchła w Christfelde, czyli Chrząstowie — Odczyt ze skanu · XII 2026
 
-81. [Głos Koszaliński, nr 102 (3928), 1965](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65824) · PL  
+80. [Głos Koszaliński, nr 102 (3928), 1965](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65824) · PL  
    Lista kandydatów do Wojewódzkiej Rady Narodowej, okręg nr 10 Człuchów, miejsce trzecie — Odczyt ze skanu · XII 2026
 
-82. [Głos Koszaliński, nr 179 (4597), VII 1967](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66693) · PL  
+81. [Głos Koszaliński, nr 179 (4597), VII 1967](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66693) · PL  
    P. Ślewa, „Radzą nie tylko Radzie”: zespół rolny gromady Mosiny — Odczyt ze skanu · XII 2026
 
-83. [Dziennik Bałtycki, dodatek Dziennik Człuchowski, 21 X 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81962) · PL  
+82. [Dziennik Bałtycki, dodatek Dziennik Człuchowski, 21 X 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81962) · PL  
    „Niebezpieczne zabytki”: stare oczyszczalnie w Płonicy i Jęcznikach Małych — Tekst rozpoznany maszynowo · XII 2026
 
-84. [Justiz-Ministerial-Blatt, 25 I 1839](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7TC4ZEBUBK3U22ZNQXRDRLCZNWQBBOZF?issuepage=3) · DE  
+83. [Justiz-Ministerial-Blatt, 25 I 1839](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7TC4ZEBUBK3U22ZNQXRDRLCZNWQBBOZF?issuepage=3) · DE  
    S. 3: zarząd sądu patrymonialnego Platendienst przejmuje na razie sąd w Debrznie. — Odczyt ze skanu · XII 2026
 
-85. [Brockhaus Bilder-Conversations-Lexikon, tom 3, Lipsk 1839](http://www.zeno.org/nid/20000852112) · DE  
+84. [Brockhaus Bilder-Conversations-Lexikon, tom 3, Lipsk 1839](http://www.zeno.org/nid/20000852112) · DE  
    S. 427–428, hasło „Patrimonialgerichtsbarkeit”: prawo sądzenia, które należało do ziemi i przechodziło na każdego jej właściciela. — Strona internetowa · XII 2026
 
-86. [National-Zeitung, 1 III 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OA2IZHQODKVTPWI23F5BS5H7AFTPSCWZ?issuepage=2) · DE  
+85. [National-Zeitung, 1 III 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OA2IZHQODKVTPWI23F5BS5H7AFTPSCWZ?issuepage=2) · DE  
    S. 2: początek procesu w Chojnicach i lista przysięgłych, wśród nich Julius Witte z Płonicy. — Odczyt ze skanu · XII 2026
 
-87. [Staatsbürger-Zeitung, 2 III 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KTQNCYBBEOZR5VGZJAHWIXVFH2CSJEIE?issuepage=5) · DE  
+86. [Staatsbürger-Zeitung, 2 III 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KTQNCYBBEOZR5VGZJAHWIXVFH2CSJEIE?issuepage=5) · DE  
    S. 5: oskarżeni, pożar z 1881 roku, wyrok z Koszalina i początek procesu w Chojnicach 29 II. Gazeta antysemicka, niechętna oskarżonym. — Odczyt ze skanu · XII 2026
 
-88. [Ruhrorter Zeitung, 8 III 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4CKV3ZTXETGSNBSUIG3U2I6OHVHZWZXA?issuepage=2) · DE  
+87. [Ruhrorter Zeitung, 8 III 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4CKV3ZTXETGSNBSUIG3U2I6OHVHZWZXA?issuepage=2) · DE  
    S. 2, dział „Vermischtes”: prokurator żądał winy wszystkich, wszyscy są uniewinnieni. — Odczyt ze skanu · XII 2026
 
-89. [Hugo Friedländer, Kulturhistorische Kriminal-Prozesse, tom 1, Berlin 1908](https://de.wikisource.org/wiki/Seite:Friedlaender-Kulturhistorische_Kriminal-Prozesse-Band_1_(1908).djvu/46) · DE  
+88. [Hugo Friedländer, Kulturhistorische Kriminal-Prozesse, tom 1, Berlin 1908](https://de.wikisource.org/wiki/Seite:Friedlaender-Kulturhistorische_Kriminal-Prozesse-Band_1_(1908).djvu/46) · DE  
    S. 45–48: mowa Henriciego, pożar synagogi w Szczecinku, wyrok w Koszalinie i uniewinnienie w Chojnicach. Miesiąc pożaru autor podaje błędnie. — Strona internetowa · XII 2026
 
-90. [Deutsche Tageszeitung, 2 III 1898](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RUFRBNLFXJZANTHKDX24N2DVSCXONR4H?issuepage=9) · DE  
+89. [Deutsche Tageszeitung, 2 III 1898](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RUFRBNLFXJZANTHKDX24N2DVSCXONR4H?issuepage=9) · DE  
    S. 9, dział listów: zarządca C. Robe pyta o najlepszy siewnik. — Odczyt ze skanu · XII 2026
 
-91. [Deutsche Tageszeitung, 20 IX 1915](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MYVF4BYBHBTUT7MOIQ4GLHSPIUJ66JV5?issuepage=8) · DE  
+90. [Deutsche Tageszeitung, 20 IX 1915](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MYVF4BYBHBTUT7MOIQ4GLHSPIUJ66JV5?issuepage=8) · DE  
    S. 8, ogłoszenie: majątek Płonica szuka zarządcy do tysiąca mórg. — Odczyt ze skanu · XII 2026
 
-92. [Deutsche Tageszeitung, 19 VI 1917](https://www.deutsche-digitale-bibliothek.de/newspaper/item/73MZN4I44FS2R4733ZSPJ54DSP42PENT?issuepage=7) · DE  
+91. [Deutsche Tageszeitung, 19 VI 1917](https://www.deutsche-digitale-bibliothek.de/newspaper/item/73MZN4I44FS2R4733ZSPJ54DSP42PENT?issuepage=7) · DE  
    S. 7, ogłoszenie Wittego: potrzebny dojarz „najlepiej z własnymi ludźmi”. — Odczyt ze skanu · XII 2026
 
-93. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 19 V 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X2VXSVAPWN6JU5PWDFQOP6G3ZPZJ3LRB?issuepage=28) · DE  
+92. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 19 V 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X2VXSVAPWN6JU5PWDFQOP6G3ZPZJ3LRB?issuepage=28) · DE  
    S. 28, rejestr spółdzielni: Marquardt, właściciel majątku z młynem, odchodzi z zarządu kasy w Mosinach, wchodzi A. Witte. — Odczyt ze skanu · XII 2026
 
-94. [Dorstener Volkszeitung, 4 X 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HSKZPICTVBUXBAH2J7CB37CJQ3TWON7K?issuepage=4) · DE  
+93. [Dorstener Volkszeitung, 4 X 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HSKZPICTVBUXBAH2J7CB37CJQ3TWON7K?issuepage=4) · DE  
    S. 4: start w Insterburgu i zapowiedziana trasa do Dortmundu. Po korytarzu pierwsza na liście jest Płonica. — Odczyt ze skanu · XII 2026
 
-95. [Hannoverscher Kurier, 22 X 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L5GDAE4HQCH6AA6GL44ZDK3XUZSHFI4E?issuepage=8) · DE  
+94. [Hannoverscher Kurier, 22 X 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L5GDAE4HQCH6AA6GL44ZDK3XUZSHFI4E?issuepage=8) · DE  
    S. 8: jeźdźcy w Hildesheim, skład grupy, plan dnia i pasza. Trasa podana skrótem, przez Wierzchowo. — Tekst rozpoznany maszynowo · XII 2026
 
-96. [Oldenburgische Volkszeitung, 28 X 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PTIA73BR2OAZUO76ZE47B5HZQCDQTRFK?issuepage=2) · DE  
+95. [Oldenburgische Volkszeitung, 28 X 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PTIA73BR2OAZUO76ZE47B5HZQCDQTRFK?issuepage=2) · DE  
    S. 2: przyjazd jeźdźców do Dortmundu 25 X 1926. — Tekst rozpoznany maszynowo · XII 2026
 
-97. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 6 VIII 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JGTTFMBESKWBAM35I45AOXNSM7GR6Y7Z?issuepage=11) · DE  
+96. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 6 VIII 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JGTTFMBESKWBAM35I45AOXNSM7GR6Y7Z?issuepage=11) · DE  
    S. 11, rejestr spółdzielni sądu w Złotowie: Arnold Witte z Płonicy w zarządzie kasy Raiffeisena. — Odczyt ze skanu · XII 2026
 
-98. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 15 VII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81944) · PL  
+97. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 15 VII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81944) · PL  
    S. 1 i 3: skarga mieszkanki przed przetargiem na biurowiec po PGR, odpowiedzi Agencji Nieruchomości Rolnych i gminy Człuchów. — Tekst rozpoznany maszynowo · XII 2026
 
-99. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 19 VIII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81949) · PL  
+98. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 19 VIII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81949) · PL  
    S. 2: rozmowa z dozorcą i jego żoną, którzy kupili biurowiec. — Tekst rozpoznany maszynowo · XII 2026
 
-100. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 21 V 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82627) · PL  
+99. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 21 V 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82627) · PL  
    S. 4: oferty na przebudowę drogi z Dębnicy do Płonicy i plan remontu drogi wewnętrznej w Płonicy. — Tekst rozpoznany maszynowo · XII 2026
 
-101. [Głos Słupski, nr 55, 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+100. [Głos Słupski, nr 55, 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
    Kalendarz walk z 1945 roku: miejscowości i dni ich zajęcia. — Tekst rozpoznany maszynowo · XII 2026
 
-102. [Deutscher Reichsanzeiger, 15 VIII 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MDISNVJCFT3VV33LU6M4JDYLOTWZM2BB?issuepage=15) · DE  
+101. [Deutscher Reichsanzeiger, 15 VIII 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MDISNVJCFT3VV33LU6M4JDYLOTWZM2BB?issuepage=15) · DE  
    S. 15: wpis spółdzielni mleczarskiej w Mosinach, statut z 21 lipca i zarząd. — Odczyt ze skanu · XII 2026
 
-103. [Dziennik Człuchowski, 25 I 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67387) · PL  
+102. [Dziennik Człuchowski, 25 I 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67387) · PL  
    „Najgorsze trzy tygodnie”: zasypane drogi w powiecie, między innymi Bukowo–Płonica. — Tekst rozpoznany maszynowo · XII 2026
 
-104. [Kölnische Zeitung, 5 II 1871](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q4P4TFPDNFHDTUIURF2QUMD3WRIIRCEF?issuepage=4) · DE  
+103. [Kölnische Zeitung, 5 II 1871](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q4P4TFPDNFHDTUIURF2QUMD3WRIIRCEF?issuepage=4) · DE  
    S. 4, lista rannych, batalion landwery z Chojnic: „J. Roeding, Platendienst”, lekko ranny przed Belfortem 4 stycznia. — Odczyt ze skanu · XII 2026
 
-105. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 8 II 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67389) · PL  
+104. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 8 II 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67389) · PL  
    Reportaż z Płonicy, między innymi o dowożeniu dzieci do szkół. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
