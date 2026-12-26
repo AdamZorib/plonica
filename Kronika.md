@@ -76,6 +76,10 @@ W 1836 roku urząd zauważył, że katolicy z Mąkowa i Platendienst nie nal
 
 W 1570 roku wieś należała do parafii w Mosinach. [4](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n237/mode/1up) W 1789 roku spis podał kościół w Ogorzelinach. [9](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=317) Jak to się stało, że potem nie było żadnego, nie wiemy.
 
+### Sąd pana
+
+W państwach niemieckich prawo sądzenia często należało do ziemi. Kto kupił dobra, dostawał je razem z nimi. [85](http://www.zeno.org/nid/20000852112) Własny sąd miały też dobra Platendienst. W styczniu 1839 roku urzędowe pismo podało, że jego sprawy przejmuje na razie sąd w [Debrznie](https://adamzorib.github.io/debrzno/). [84](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7TC4ZEBUBK3U22ZNQXRDRLCZNWQBBOZF?issuepage=3) Dlaczego, nie wiemy.
+
 ### Wyspa
 
 W 1818 roku z powiatu chojnickiego wydzielono człuchowski. [36](https://de.wikipedia.org/wiki/Kreis_Schlochau) Platendienst, Mąkowo i Małe Jęczniki zostały przy Chojnicach. Dookoła był już powiat człuchowski. W 1878 roku landrat wyjaśniał to w piśmie, które wydrukowano dla sejmu w Berlinie. Nazwał te trzy miejsca eksklawą, czyli wyspą. [21](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=981)
@@ -120,13 +124,19 @@ Albert Martin Schmidt, urodzony w 1862 roku, nie stawił się do wojska. W 18
 
 ### Jezioro, które się skurczyło
 
-Na mapie z około 1800 roku długie jezioro zaczyna się między Platendienst a Mąkowem i sięga aż po [Wierzchowo](https://adamzorib.github.io/wierzchowo/). [10](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) W lutym i marcu 1876 roku mierniczy Löbel narysował plan. Staw przy młynie w Wierzchowie miał być spuszczony, a jezioro w części osuszone. Koryto rzeki Kamionki miało być uregulowane. Chodziło o „grunt, z którego będzie pożytek”. [20](https://www.digitale-sammlungen.de/de/view/bsb11370493?page=137)
+Na mapie z około 1800 roku długie jezioro zaczyna się między Platendienst a Mąkowem i sięga aż po Wierzchowo. [10](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) W lutym i marcu 1876 roku mierniczy Löbel narysował plan. Staw przy młynie w Wierzchowie miał być spuszczony, a jezioro w części osuszone. Koryto rzeki Kamionki miało być uregulowane. Chodziło o „grunt, z którego będzie pożytek”. [20](https://www.digitale-sammlungen.de/de/view/bsb11370493?page=137)
 
 Do związku łąkowego weszło czterech właścicieli z Platendienst: Albert Gabriel, August Sieg, August Gabriel i Julius Witte. [20](https://www.digitale-sammlungen.de/de/view/bsb11370493?page=137) Na mapie z 1935 roku jezioro jeszcze jest, ale dużo krótsze. Na zachód od niego, w stronę Płonicy, są mokre łąki i prosta rzeka. Od strony Wierzchowa też są łąki z rowami. [41](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2370_(978)_Schlochau_1935_IfL.jpg)
 
 ![Czterech właścicieli](assets/statut-1878.webp)
 
 Statut związku łąkowego. Pod numerem IV czterej właściciele łąk z Platendienst. Złożone z trzech miejsc jednej strony. [20](https://www.digitale-sammlungen.de/de/view/bsb11370493?page=137)
+
+### Witte wśród przysięgłych
+
+W piątek 18 lutego 1881 roku w Szczecinku spłonęła synagoga. [87](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KTQNCYBBEOZR5VGZJAHWIXVFH2CSJEIE?issuepage=5) Kilka dni wcześniej przemawiał tam Ernst Henrici z Berlina, który podburzał ludzi przeciw Żydom. [89](https://de.wikisource.org/wiki/Seite:Friedlaender-Kulturhistorische_Kriminal-Prozesse-Band_1_(1908).djvu/46) O podpalenie oskarżono jednak samych Żydów. Jesienią 1883 roku sąd w Koszalinie skazał czterech. Dwóch za pomoc przy podpaleniu, dwóch za to, że nie zawiadomili władz. Samego podpalenia przysięgli im nie przypisali. Wyższy sąd ten wyrok uchylił i kazał sądzić od nowa, w Chojnicach. [87](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KTQNCYBBEOZR5VGZJAHWIXVFH2CSJEIE?issuepage=5)
+
+Nowy proces zaczął się 29 lutego 1884 roku. [87](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KTQNCYBBEOZR5VGZJAHWIXVFH2CSJEIE?issuepage=5) Jednym z dwunastu wylosowanych przysięgłych był Julius Witte z Płonicy. Drugi, Döpke, przyjechał z [Bukowa](https://adamzorib.github.io/bukowo/). [86](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OA2IZHQODKVTPWI23F5BS5H7AFTPSCWZ?issuepage=2) Prokurator chciał, żeby uznali winę wszystkich oskarżonych. Na początku marca wszystkich uniewinniono. [88](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4CKV3ZTXETGSNBSUIG3U2I6OHVHZWZXA?issuepage=2) [89](https://de.wikisource.org/wiki/Seite:Friedlaender-Kulturhistorische_Kriminal-Prozesse-Band_1_(1908).djvu/46) Oskarżenie, że Żydzi sami spalili swoją synagogę, było fałszywe. Jak głosował Witte, nie wiemy.
 
 ### Także muzyki
 
@@ -164,6 +174,14 @@ Ogłoszenie z gazety z Grudziądza. Otto Robe ma się zgłosić po 10 000 ma
 
 Nazwisko mieli to samo, więc pewnie byli rodziną. Czy Otto przeczytał ogłoszenie, nie wiemy.
 
+### Który siewnik?
+
+W marcu 1898 roku zarządca Robe zapytał przez gazetę innych rolników, który siewnik jest „najlepszy pod każdym względem”. Opisał przy tym tutejsze pola: teren równy, ziemia dobra, średnia, „plenna”. [90](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RUFRBNLFXJZANTHKDX24N2DVSCXONR4H?issuepage=9)
+
+![„Welche Drillmaschine?”](assets/u_siewnik1898.webp)
+
+Pytanie zarządcy Robego do innych rolników, marzec 1898 roku. Drillmaschine to siewnik. [90](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RUFRBNLFXJZANTHKDX24N2DVSCXONR4H?issuepage=9)
+
 ### Gołębie jaja
 
 W lipcu 1899 roku spadł tu grad wielki jak gołębie jaja. Zniszczył też pola w [Mosinach](https://adamzorib.github.io/mosiny/) i Bukowie. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
@@ -182,7 +200,27 @@ U góry książka telefoniczna z 1914 roku, niżej z 1942. Złożone z dwó
 
 W czasie pierwszej wojny, w maju 1917 roku, na listę strat trafił Franz Schwarz z Platendienst. Był ranny. [37](https://doi.org/10.5281/zenodo.18330751)
 
-W 1925 roku Platendienst należał już do gminy Mosiny. [40](http://web.archive.org/web/2016/http://gemeinde.mossin.kreis-schlochau.de/) Co się tu działo w 1945 roku i co się stało z Arnoldem Wittem, nie wiemy.
+W 1925 roku Platendienst należał już do gminy Mosiny. [40](http://web.archive.org/web/2016/http://gemeinde.mossin.kreis-schlochau.de/)
+
+### Dojarz z własnymi ludźmi
+
+W czasie pierwszej wojny dwór szukał ludzi przez gazetę. We wrześniu 1915 roku chodziło o zarządcę, który poprowadzi gospodarstwo na tysiącu mórg. [91](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MYVF4BYBHBTUT7MOIQ4GLHSPIUJ66JV5?issuepage=8) W czerwcu 1917 roku Witte potrzebował dojarza do około czterdziestu krów i sześćdziesięciu sztuk młodego bydła. Dojarz miał przyjść „najlepiej z własnymi ludźmi”. [92](https://www.deutsche-digitale-bibliothek.de/newspaper/item/73MZN4I44FS2R4733ZSPJ54DSP42PENT?issuepage=7)
+
+### Konno do Dortmundu
+
+29 września 1926 roku z Insterburga w Prusach Wschodnich ruszyła grupa jeźdźców. Jechali na turniej do Dortmundu, na drugi koniec Niemiec. Przez polskie Pomorze konie przewieziono pociągiem. Potem jeźdźcy mieli znowu wsiąść na siodła. Gazeta wydrukowała zapowiedzianą trasę. Pierwsza na niej jest Płonica, a zaraz po niej [Lędyczek](https://adamzorib.github.io/ledyczek/). [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HSKZPICTVBUXBAH2J7CB37CJQ3TWON7K?issuepage=4)
+
+![„Platendienst, Landeck, Ratzebuhr”](assets/u_trasa1926.webp)
+
+Zapowiedziana trasa jazdy do Dortmundu, październik 1926 roku. Płonica jest pierwsza po korytarzu. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HSKZPICTVBUXBAH2J7CB37CJQ3TWON7K?issuepage=4)
+
+Było ich dziewięciu: dwaj dawni oficerowie i siedmiu młodych z wiejskich klubów jeździeckich, od dziewiętnastu do dwudziestu pięciu lat. Bagaż jechał za nimi wozem. Ruszali koło ósmej rano, koło czwartej szukali noclegu. Dziennie robili przeciętnie 53 kilometry. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L5GDAE4HQCH6AA6GL44ZDK3XUZSHFI4E?issuepage=8) 25 października byli w Dortmundzie. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PTIA73BR2OAZUO76ZE47B5HZQCDQTRFK?issuepage=2)
+
+To plan trasy, a nie relacja. Późniejsza gazeta wymienia [Wierzchowo](https://adamzorib.github.io/wierzchowo/), pobliską stację przy granicy. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L5GDAE4HQCH6AA6GL44ZDK3XUZSHFI4E?issuepage=8) Czy jeźdźcy naprawdę przejechali przez Płonicę, nie wiemy.
+
+### Witte w zarządach
+
+Arnold Witte zajmował się też pieniędzmi sąsiadów. W 1921 roku dziedzic A. Witte, najpewniej on, wszedł do zarządu kasy [w Mosinach](https://adamzorib.github.io/mosiny/#kasa1921). [93](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X2VXSVAPWN6JU5PWDFQOP6G3ZPZJ3LRB?issuepage=28) 6 lipca 1929 roku sąd zapisał, że Arnold Witte wszedł do zarządu kasy rolniczej w Złotowie. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JGTTFMBESKWBAM35I45AOXNSM7GR6Y7Z?issuepage=11) Co się tu działo w 1945 roku i co się stało z Arnoldem, nie wiemy.
 
 ## 1945–1990 · Do szkoły dyliżansem
 
@@ -322,6 +360,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **26 V 1836** — Katolicy przypisani do Dębnicy. [14](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=445)
 
+**I 1839** — Sprawy sądu dziedzica przejmuje na razie sąd w Debrznie. [84](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7TC4ZEBUBK3U22ZNQXRDRLCZNWQBBOZF?issuepage=3)
+
 **17 IX 1841** — Ewangelicy przypisani do Starego Gronowa. [15](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=662)
 
 **1846** — Dwór należy do Wittego. Siedem domów, 55 osób. [16](https://www.digitale-sammlungen.de/de/view/bsb10001057?page=104)
@@ -336,6 +376,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **9 I 1878** — Landrat pisze o wyspie powiatu chojnickiego. [21](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=981)
 
+**29 II 1884** — Julius Witte przysięgłym w procesie o pożar synagogi w Szczecinku. W marcu fałszywie oskarżeni Żydzi zostają uniewinnieni. [86](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OA2IZHQODKVTPWI23F5BS5H7AFTPSCWZ?issuepage=2) [88](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4CKV3ZTXETGSNBSUIG3U2I6OHVHZWZXA?issuepage=2)
+
 **29 IX 1885** — Wyrok na Alberta Martina Schmidta za uchylanie się od wojska. [26](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1715)
 
 **1892** — Witte szuka wychowawczyni dla dwóch córek. [27](https://www.digitale-sammlungen.de/de/view/bsb11464038?page=698)
@@ -346,11 +388,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XII 1896** — Na Ottona Robego czeka 10 000 marek. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_292_257858/page/n3)
 
+**III 1898** — Zarządca Robe pyta przez gazetę o najlepszy siewnik. [90](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RUFRBNLFXJZANTHKDX24N2DVSCXONR4H?issuepage=9)
+
 **VII 1899** — Grad wielki jak gołębie jaja. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
 
 **1914** — Witte ma telefon numer 22. [39](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up)
 
+**VI 1917** — Witte szuka dojarza do czterdziestu krów. [92](https://www.deutsche-digitale-bibliothek.de/newspaper/item/73MZN4I44FS2R4733ZSPJ54DSP42PENT?issuepage=7)
+
 **1 XII 1919** — Platendienst przechodzi do powiatu człuchowskiego. [36](https://de.wikipedia.org/wiki/Kreis_Schlochau)
+
+**X 1926** — Płonica na trasie jazdy konnej do Dortmundu. To plan, nie relacja. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HSKZPICTVBUXBAH2J7CB37CJQ3TWON7K?issuepage=4)
+
+**6 VII 1929** — Sąd zapisuje Arnolda Wittego w zarządzie kasy w Złotowie. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JGTTFMBESKWBAM35I45AOXNSM7GR6Y7Z?issuepage=11)
 
 **1942** — Witte nadal ma numer 22. [42](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1149/mode/1up)
 
@@ -788,6 +838,48 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 83. [Dziennik Bałtycki, dodatek Dziennik Człuchowski, 21 X 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81962) · PL  
    „Niebezpieczne zabytki”: stare oczyszczalnie w Płonicy i Jęcznikach Małych — Tekst rozpoznany maszynowo · XII 2026
+
+84. [Justiz-Ministerial-Blatt, 25 I 1839](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7TC4ZEBUBK3U22ZNQXRDRLCZNWQBBOZF?issuepage=3) · DE  
+   S. 3: zarząd sądu patrymonialnego Platendienst przejmuje na razie sąd w Debrznie. — Odczyt ze skanu · XII 2026
+
+85. [Brockhaus Bilder-Conversations-Lexikon, tom 3, Lipsk 1839](http://www.zeno.org/nid/20000852112) · DE  
+   S. 427–428, hasło „Patrimonialgerichtsbarkeit”: prawo sądzenia, które należało do ziemi i przechodziło na każdego jej właściciela. — Strona internetowa · XII 2026
+
+86. [National-Zeitung, 1 III 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OA2IZHQODKVTPWI23F5BS5H7AFTPSCWZ?issuepage=2) · DE  
+   S. 2: początek procesu w Chojnicach i lista przysięgłych, wśród nich Julius Witte z Płonicy. — Odczyt ze skanu · XII 2026
+
+87. [Staatsbürger-Zeitung, 2 III 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KTQNCYBBEOZR5VGZJAHWIXVFH2CSJEIE?issuepage=5) · DE  
+   S. 5: oskarżeni, pożar z 1881 roku, wyrok z Koszalina i początek procesu w Chojnicach 29 II. Gazeta antysemicka, niechętna oskarżonym. — Tekst rozpoznany maszynowo · XII 2026
+
+88. [Ruhrorter Zeitung, 8 III 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4CKV3ZTXETGSNBSUIG3U2I6OHVHZWZXA?issuepage=2) · DE  
+   S. 2, dział „Vermischtes”: prokurator żądał winy wszystkich, wszyscy są uniewinnieni. — Odczyt ze skanu · XII 2026
+
+89. [Hugo Friedländer, Kulturhistorische Kriminal-Prozesse, tom 1, Berlin 1908](https://de.wikisource.org/wiki/Seite:Friedlaender-Kulturhistorische_Kriminal-Prozesse-Band_1_(1908).djvu/46) · DE  
+   S. 45–48: mowa Henriciego, pożar synagogi w Szczecinku, wyrok w Koszalinie i uniewinnienie w Chojnicach. Miesiąc pożaru autor podaje błędnie. — Strona internetowa · XII 2026
+
+90. [Deutsche Tageszeitung, 2 III 1898](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RUFRBNLFXJZANTHKDX24N2DVSCXONR4H?issuepage=9) · DE  
+   S. 9, dział listów: zarządca C. Robe pyta o najlepszy siewnik. — Odczyt ze skanu · XII 2026
+
+91. [Deutsche Tageszeitung, 20 IX 1915](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MYVF4BYBHBTUT7MOIQ4GLHSPIUJ66JV5?issuepage=8) · DE  
+   S. 8, ogłoszenie: majątek Płonica szuka zarządcy do tysiąca mórg. — Tekst rozpoznany maszynowo · XII 2026
+
+92. [Deutsche Tageszeitung, 19 VI 1917](https://www.deutsche-digitale-bibliothek.de/newspaper/item/73MZN4I44FS2R4733ZSPJ54DSP42PENT?issuepage=7) · DE  
+   S. 7, ogłoszenie Wittego: potrzebny dojarz „najlepiej z własnymi ludźmi”. — Odczyt ze skanu · XII 2026
+
+93. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 19 V 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X2VXSVAPWN6JU5PWDFQOP6G3ZPZJ3LRB?issuepage=28) · DE  
+   S. 28, rejestr spółdzielni: Marquardt, właściciel majątku z młynem, odchodzi z zarządu kasy w Mosinach, wchodzi A. Witte. — Odczyt ze skanu · XII 2026
+
+94. [Dorstener Volkszeitung, 4 X 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HSKZPICTVBUXBAH2J7CB37CJQ3TWON7K?issuepage=4) · DE  
+   S. 4: start w Insterburgu i zapowiedziana trasa do Dortmundu. Po korytarzu pierwsza na liście jest Płonica. — Odczyt ze skanu · XII 2026
+
+95. [Hannoverscher Kurier, 22 X 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L5GDAE4HQCH6AA6GL44ZDK3XUZSHFI4E?issuepage=8) · DE  
+   S. 8: jeźdźcy w Hildesheim, skład grupy, plan dnia i pasza. Trasa podana skrótem, przez Wierzchowo. — Tekst rozpoznany maszynowo · XII 2026
+
+96. [Oldenburgische Volkszeitung, 28 X 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PTIA73BR2OAZUO76ZE47B5HZQCDQTRFK?issuepage=2) · DE  
+   S. 2: przyjazd jeźdźców do Dortmundu 25 X 1926. — Tekst rozpoznany maszynowo · XII 2026
+
+97. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 6 VIII 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JGTTFMBESKWBAM35I45AOXNSM7GR6Y7Z?issuepage=11) · DE  
+   S. 11, rejestr spółdzielni sądu w Złotowie: Arnold Witte z Płonicy w zarządzie kasy Raiffeisena. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
