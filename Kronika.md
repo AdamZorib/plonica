@@ -160,6 +160,10 @@ Wydział powiatowy w Chojnicach ogłasza, że gmina Platendienst połączyła s
 
 Co się stało z Gabrielami i Siegiem, nie wiemy. Może Witte wykupił ich ziemię, ale dowodu nie mamy.
 
+### Jeden przeciw
+
+Na początku listopada 1894 roku gazeta opisała zebranie powiatowego związku rolników. Przyszło wielu ludzi, przyjechał nawet prezydent rejencji z Kwidzyna. Rozmawiano o izbach rolniczych. Miały to być nowe rady złożone z samych rolników. Witte z Płonicy powiedział, że są niepotrzebne. Czterej inni, wśród nich Wendt z [Przechlewa](https://adamzorib.github.io/przechlewo/), byli za. Nikt więcej się nie sprzeciwił i zebranie poparło izby. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_259_247856/page/n8) Był to najpewniej Julius Witte. Rok później już nie żył. [73](https://archive.org/details/dlibra.bibliotekaelblaska.pl.285.13757853/page/n2)
+
 ### Śmierć dziedzica
 
 Na początku grudnia 1895 roku gazeta z Elbląga podała, że zmarł Julius Witte, dziedzic z Platendienst. [73](https://archive.org/details/dlibra.bibliotekaelblaska.pl.285.13757853/page/n2) Arnold Witte, następny dziedzic, miał wtedy sześć lat. Julius był pewnie jego ojcem. [35](https://archive.org/details/kpbc.umk.pl.644_Danzig_programm_1909_001_227127)
@@ -314,6 +318,8 @@ W 2002 roku młodzi piłkarze ze wsi musieli sami zarobić na ubezpieczenie. Z
 
 W maju 2004 roku Płomień był ostatni w tabeli. Po dwunastu meczach miał zero punktów. Strzelił 10 bramek, a stracił 64. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232)
 
+W czerwcu 2004 roku wójt opowiadał gazecie o piłce nożnej w gminie. Mówił, że policja interweniowała w Płonicy nawet dwa razy dziennie, a odkąd jest boisko, dużo rzadziej. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78237)
+
 ### Spór o biurowiec
 
 Po PGR w Płonicy zostały między innymi trzy obory, betonowa stodoła i biurowiec. Sprzedawała je Agencja Nieruchomości Rolnych. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81949) Przetarg na biurowiec wyznaczono na 22 lipca 2005 roku. Jedna z mieszkanek też chciała wystartować. Skarżyła się, że datę poznała dopiero od dziennikarzy, a w agencji mówiono jej, że musi kupić całe gospodarstwo. Dozorca terenu już w biurowcu mieszkał i go remontował. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81944)
@@ -336,6 +342,10 @@ W lutym 2007 roku wybierano wspólnego sołtysa [Dębnicy](https://adamzorib.g
 
 Na tym samym zebraniu złożono wniosek o osobne sołectwo. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82040) Według gazety Płonica dostała je już w marcu. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82623)
 
+### Najwyższa palma
+
+Przed Wielkanocą 2007 roku koła gospodyń z gminy Człuchów pokazały swoje potrawy i palmy. Najwyższą palmę zrobiły kobiety z Płonicy. Jury wolało jednak palmę z [Jęcznik](https://adamzorib.github.io/jeczniki/). Za najlepsze potrawy uznano „jaskółcze gniazdo” i chrzan z [Dębnicy](https://adamzorib.github.io/debnica/). [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82046)
+
 ### „Autostrady tu na pewno nie będzie”
 
 W 2002 roku mieszkaniec Płonicy mówił, że najważniejsza jest droga do Dębnicy. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67392) Potem ją utwardzono, ale wyboje wracały. Pod koniec 2007 roku wciąż była polna i pełna wybojów. Tędy do Człuchowa było sześć kilometrów. Asfaltem, przez Bukowo i Wierzchowo, piętnaście. „W zasadzie wszyscy jeżdżą polną drogą, mimo że cierpią na tym samochody”, opowiadała jedna z mieszkanek. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82272)
@@ -345,6 +355,12 @@ Sekretarz gminy tłumaczył, że kilometr asfaltu kosztuje ponad milion złotych
 Na jesieni 2009 roku gmina poprosiła o pieniądze z państwowego programu. Była siedemnasta na liście, tuż pod kreską. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82463) Pomogły oszczędności innych gmin i powiatów. Ich przetargi wyszły taniej i pieniędzy starczyło także na tę drogę. Dwa kilometry miały kosztować 1,7 miliona złotych, prawie dwa razy mniej, niż zakładano. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82628) Zamiast asfaltu zaplanowano polbruk. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629) Relacji z otwarcia drogi nie znaleźliśmy. W 2010 roku gmina zapowiadała też remont 650 metrów drogi w samej Płonicy, w stronę Bukowa. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82627)
 
 Wcześniej do Dębnicy i Płonicy doprowadzono kanalizację, siedem i pół kilometra rur. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82630)
+
+### Słońce i trzydzieści jeden gatunków ptaków
+
+W czerwcu 2024 roku do gminy wpłynął wniosek o dużą elektrownię słoneczną na polach koło Płonicy. Ma mieć moc do 30 megawatów. [108](https://bip.ugczluchow.pl/budowa-instalacji-fotowoltaicznej-o-mocy-do-30-mw-wraz-z-towarzyszaca-infrastruktura-zlokalizowanego-na-dzialkach-o-numerach-ewidencyjnych-510-i-32-obreb-ewidencyjny-plonica-gm-czluchow.html) Przyrodnicy sprawdzili, co żyje na tych polach i tuż obok. Naliczyli 31 gatunków ptaków, wśród nich bociana białego, czajkę i żurawia. W maju 2024 roku zobaczyli sarnę z młodymi, a rok później żabę wodną. [109](https://bip.ugczluchow.pl/files/file_add/download/2718_inwentaryzacja-przyrodniczaepv-plonica-30-mwsign.pdf)
+
+24 listopada 2026 roku wójt ogłosił, że zebrano już dowody w tej sprawie. Decyzji jeszcze nie znamy. [108](https://bip.ugczluchow.pl/budowa-instalacji-fotowoltaicznej-o-mocy-do-30-mw-wraz-z-towarzyszaca-infrastruktura-zlokalizowanego-na-dzialkach-o-numerach-ewidencyjnych-510-i-32-obreb-ewidencyjny-plonica-gm-czluchow.html)
 
 ### Dziś
 
@@ -410,6 +426,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **8 IX 1893** — Król rozwiązuje gminę Platendienst. [28](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=543)
 
+**XI 1894** — Gazeta: Witte jest przeciw izbom rolniczym. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_259_247856/page/n8)
+
 **XII 1895** — Umiera dziedzic Julius Witte. [73](https://archive.org/details/dlibra.bibliotekaelblaska.pl.285.13757853/page/n2)
 
 **XII 1896** — Na Ottona Robego czeka 10 000 marek. [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_292_257858/page/n3)
@@ -468,7 +486,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **III 2007** — Płonica dostaje własne sołectwo. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82623)
 
+**III 2007** — Kobiety z Płonicy robią najwyższą palmę na gminnym pokazie. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82046)
+
 **V 2010** — Przetarg na drogę do Dębnicy. Zaplanowano polbruk. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629)
+
+**VI 2024** — Wniosek o dużą elektrownię słoneczną koło Płonicy. [108](https://bip.ugczluchow.pl/budowa-instalacji-fotowoltaicznej-o-mocy-do-30-mw-wraz-z-towarzyszaca-infrastruktura-zlokalizowanego-na-dzialkach-o-numerach-ewidencyjnych-510-i-32-obreb-ewidencyjny-plonica-gm-czluchow.html)
 
 ## Liczby, nazwy, osoby
 
@@ -937,6 +959,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 104. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 8 II 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67389) · PL  
    Reportaż z Płonicy, między innymi o dowożeniu dzieci do szkół. — Tekst rozpoznany maszynowo · XII 2026
+
+105. [„Der Gesellige”, Grudziądz, nr 259, 4 XI 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_259_247856/page/n8) · DE  
+   Posiedzenie powiatowego związku rolniczego w Człuchowie: spór o izby rolnicze. — Odczyt ze skanu · XII 2026
+
+106. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 25 VI 2004](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78237) · PL  
+   Rozmowa o piłce nożnej w gminie Człuchów: mniej interwencji policji w Płonicy po otwarciu boiska. — Tekst rozpoznany maszynowo · XII 2026
+
+107. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 30 III 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82046) · PL  
+   Piotr Furtak, „Palmy, kurczaki i stado zajęcy”: pokaz kół gospodyń z gminy Człuchów. — Tekst rozpoznany maszynowo · XII 2026
+
+108. [Biuletyn Informacji Publicznej, Urząd Gminy Człuchów](https://bip.ugczluchow.pl/budowa-instalacji-fotowoltaicznej-o-mocy-do-30-mw-wraz-z-towarzyszaca-infrastruktura-zlokalizowanego-na-dzialkach-o-numerach-ewidencyjnych-510-i-32-obreb-ewidencyjny-plonica-gm-czluchow.html) · PL  
+   Sprawa elektrowni słonecznej do 30 MW, obręb Płonica: wniosek z 25 VI 2024 i obwieszczenie wójta z 24 XI 2026. — Strona internetowa · XII 2026
+
+109. [Inwentaryzacja przyrodnicza, elektrownia słoneczna Płonica](https://bip.ugczluchow.pl/files/file_add/download/2718_inwentaryzacja-przyrodniczaepv-plonica-30-mwsign.pdf) · PL  
+   Wykaz 31 gatunków ptaków, sarna z młodymi 24 V 2024, żuraw 10 IV 2025, żaba wodna. — Strona internetowa · XII 2026
 
 ## O opracowaniu
 
