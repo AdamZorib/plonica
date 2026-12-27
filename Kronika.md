@@ -16,6 +16,8 @@ Nazwę Platendienst pierwszy raz zapisano 21 kwietnia 1352 roku. Sołtys [Bukow
 
 Cztery lata później ziemię dostali dwaj bracia, Henning i Paul. 20 września 1356 roku wielki mistrz Zakonu Krzyżackiego dał im w [Człuchowie](https://adamzorib.github.io/czluchow/) szesnaście [łanów](https://adamzorib.github.io/czarne/slownik.html#lan). Nie wiedziano dokładnie, ile ziemi tam jest. Gdyby łanów było mniej, Zakon nie musiał dołożyć brakujących. Gdyby było o jeden, dwa albo trzy więcej, bracia mogli je zatrzymać. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-55)
+
 W zamian winni byli jedną służbę w pancerzu z blach. Po niemiecku nazywało się to „platendinst”. Mieli iść na wyprawy, bronić kraju, budować nowe zamki, poprawiać i rozbierać stare. „Kiedy, jak często i dokąd” im każą. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ![„Off dem velde zcum Platendinst genant”](assets/nadanie-1356.webp)
@@ -977,4 +979,4 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 25 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie i łacińskie omówiono po polsku. Dokumenty do 1570 roku znamy z wydań drukowanych, nie z oryginałów. Gazety po 1945 roku i zapis o Hermannie Steffenie czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Nie podajemy nazwisk osób prywatnych z gazet po 1989 roku.
+**O opracowaniu** · Wydanie pierwsze, 25 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie i łacińskie omówiono po polsku. Dokumenty do 1570 roku znamy z wydań drukowanych, nie z oryginałów. Gazety po 1945 roku i zapis o Hermannie Steffenie czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Nie podajemy nazwisk osób prywatnych z gazet po 1989 roku.**Jak zacytować** · A. Birosz, Kronika Płonicy, w: Ziemia Czarne, https://adamzorib.github.io/plonica/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
