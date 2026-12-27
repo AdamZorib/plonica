@@ -64,7 +64,7 @@ Platendienst na skraju doliny. Na wschód jezioro. Zaczyna się przed Mąkowem i
 
 ### Pod młotek
 
-W sierpniu 1830 roku berlińska gazeta zapowiedziała licytację. Sąd w Kwidzynie wystawiał Jakobsdorf ze wszystkimi folwarkami. Jednym z nich był Platendienst. Całość oszacowano na 58 318 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). Termin wyznaczono na 17 listopada. [12](https://www.digitale-sammlungen.de/de/view/bsb10486434?page=955) Kto kupił i czy w ogóle ktoś kupił, nie wiemy.
+W sierpniu 1830 roku berlińska gazeta zapowiedziała licytację. Sąd w Kwidzynie wystawiał Jakobsdorf ze wszystkimi folwarkami. Jednym z nich był Platendienst, a innym najpewniej [Małe Jęczniki](https://adamzorib.github.io/jeczniki/#jakobsdorf1830). Całość oszacowano na 58 318 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). Termin wyznaczono na 17 listopada. [12](https://www.digitale-sammlungen.de/de/view/bsb10486434?page=955) Kto kupił i czy w ogóle ktoś kupił, nie wiemy.
 
 ![58 318 talarów](assets/licytacja-1830.webp)
 
@@ -186,7 +186,7 @@ Pytanie zarządcy Robego do innych rolników, marzec 1898 roku. Drillmaschine t
 
 ### Gołębie jaja
 
-W lipcu 1899 roku spadł tu grad wielki jak gołębie jaja. Zniszczył też pola w [Mosinach](https://adamzorib.github.io/mosiny/) i Bukowie. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
+17 albo 18 lipca 1899 roku spadł tu grad wielki jak gołębie jaja. Zniszczył też pola w [Mosinach](https://adamzorib.github.io/mosiny/) i Bukowie. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
 
 ### Majątek w liczbach
 
